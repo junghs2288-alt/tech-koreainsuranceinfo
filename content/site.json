@@ -1,0 +1,28 @@
+{
+  "name": "StackBrief",
+  "name_en": "Practical AI · Automation · Coding",
+  "tagline": "Practical AI tools, automation and coding guides",
+  "description": "StackBrief is an English-language technology guide covering free AI tools, productivity software, browser automation and coding workflows. Every figure is checked against official pricing and documentation and carries the date it was verified.",
+  "base_url": "https://tech.koreainsuranceinfo.com",
+  "lang": "en",
+  "locale": "en_US",
+  "adsense_client": "ca-pub-8744625866268565",
+  "google_site_verification": "K3uAX1Qd97mMXyW4a2TBlRcNIQRsPePzTcAJuoexDns",
+  "ga4_measurement_id": "",
+  "email": "junghs2288@gmail.com",
+  "author": "StackBrief Editorial Team",
+  "author_note": "We check each claim against the vendor's own pricing page, documentation and help centre first, then write down the limits that decide whether the free plan is enough.",
+  "founded": "2026-12-25",
+  "categories": [
+    {
+      "slug": "ai-tools",
+      "name": "AI Tools",
+      "desc": "AI assistants, meeting notes, transcription, slides and image generators — what each free and paid plan really includes."
+    },
+    {
+      "slug": "automation",
+      "name": "Automation & Coding",
+      "desc": "Coding assistants, workflow automation, browser extensions and free credits that save hours every week."
+    }
+  ]
+}

@@ -1,0 +1,664 @@
+[
+  {
+    "slug": "chatgpt-plus-vs-claude-pro-vs-google-ai-pro-2027",
+    "title": "ChatGPT Plus vs Claude Pro vs Google AI Pro: Which $20 Plan Is Worth It in 2027",
+    "category": "ai-tools",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "order": 10,
+    "featured": true,
+    "author": "StackBrief Editorial Team",
+    "description": "ChatGPT Plus, Claude Pro and Google AI Pro all cost about $20 a month. We compare the published limits, context windows, coding agents and extras — and what each one leaves out.",
+    "excerpt": "All three $20 AI plans look the same on the pricing page. The differences sit in usage limits, context windows and bundled extras like 5 TB of Google storage or Claude Code.",
+    "cover": "assets/images/cover-chatgpt-claude-gemini-plans.jpg",
+    "cover_alt": "A smartphone and a laptop showing AI chat apps on a desk",
+    "cover_credit": "Pixabay",
+    "tags": [
+      "ChatGPT Plus",
+      "Claude Pro",
+      "Google AI Pro",
+      "AI pricing",
+      "Gemini",
+      "AI plans"
+    ],
+    "summary": [
+      "All three plans cost about $20 a month: ChatGPT Plus $20, Claude Pro $20 ($17 billed yearly) and Google AI Pro $19.99.",
+      "ChatGPT Plus keeps everyday text chat unlimited; Claude Pro and Google AI Pro count every message toward 5-hour and weekly limits.",
+      "Claude Pro and Google AI Pro both offer context windows up to 1M tokens; ChatGPT Plus lists 54K on Instant models and 256K on reasoning models.",
+      "Google AI Pro bundles 5 TB of storage and YouTube Premium Lite; Claude Pro includes Claude Code; ChatGPT Plus includes Codex."
+    ],
+    "body": "Three AI subscriptions sit within a few cents of each other: **ChatGPT Plus at $20 a month, Claude Pro at $20 and Google AI Pro at $19.99**. On a pricing page they look interchangeable. In daily use they are not, because each company meters usage differently, bundles different extras and sets a different context window.\n\nThis comparison uses the providers' own pricing and help pages, checked on **December 25, 2026**. Prices are in US dollars and may differ in your app store.\n\n## At a glance: the three $20 plans\n\n| | ChatGPT Plus | Claude Pro | Google AI Pro |\n| --- | --- | --- | --- |\n| Monthly price | $20 | $20 | $19.99 |\n| Yearly price | No web yearly plan ($240 a year) | $200 a year (about $17 a month) | $199.99 a year (about $16.67 a month) |\n| Main models | GPT-6 family, GPT-5.6 models; GPT-6.2 Astra and Sol in Work and Codex | Opus, Sonnet and Haiku (latest 5.5); Fable 5.1 via paid usage credits | Gemini 4 Neon (since Nov 18, 2026) and Gemini 4 Hydrogen |\n| How limits work | Everyday text chat unlimited (abuse guardrails); tools, uploads, Codex and Work capped per 5 hours, weekly limits may apply | Rolling 5-hour sessions plus a weekly limit | Refreshes every 5 hours up to a weekly limit; 4x Free |\n| Context window | 54K tokens (Instant), 256K (reasoning models) | Up to 1M tokens, varies by model | 1M tokens |\n| Coding agent | Codex (web, CLI, IDE, iOS) | Claude Code | Jules, Google Antigravity, AI Studio |\n| Browser agent | ChatGPT agent mode | Claude in Chrome | Chrome auto browse (US) |\n| Extras | Image generation, deep research, voice | Research, Projects, Claude Design, Slides, Docs | 5 TB storage, YouTube Premium Lite, Google Home Premium Standard, family sharing |\n| Next tier up | Pro from $100 a month | Max $100, Ultra $200 a month | AI Ultra from $99.99 a month |\n\n## 1. ChatGPT Plus — the most generous everyday chat\n\nOpenAI's pricing page lists everyday text chats as **unlimited on every plan, subject to abuse guardrails**. For plain questions, drafting and brainstorming, Plus is the plan where you are least likely to see a cap. That is a real difference: the other two count every chat message toward a five-hour and weekly ceiling.\n\nThe limits appear when you reach for tools. Uploads, image creation, deep research, Codex and ChatGPT Work are capped per five-hour window, and weekly limits may also apply. OpenAI's pricing document estimates **17 to 180 GPT-6.2 Sol messages, 6 to 50 GPT-6.2 Astra messages or 15 to 160 GPT-6.1 Sol messages per five-hour period on Plus**. If you hit the ceiling, you can wait for the reset or buy ChatGPT credits for Codex and Work; a turn already running is allowed to finish.\n\nThe context window depends on the model: **54K tokens on Instant models and 256K tokens on reasoning models**, which OpenAI says is roughly 320 pages of input. If you regularly feed in whole contracts or a large codebase, both Claude Pro and Google AI Pro offer more room. ChatGPT Plus has no annual web plan, so a year costs the full $240.\n\n**Best for:** people who want the broadest all-round assistant, unlimited everyday chat and a strong coding agent in Codex.\n\n## 2. Claude Pro — long documents and Claude Code\n\nAnthropic sells Claude Pro at $20 a month, or **$17 a month billed yearly ($200 up front)**. The headline feature is context: Claude Pro offers up to **1M tokens**, so you can paste a long document, a set of contracts or a large chunk of code and keep asking questions about it.\n\nUsage is metered on two levels: **a rolling five-hour session plus a weekly limit** that resets at a fixed weekly time for each account. Anthropic says Pro gives at least 5x more usage per five-hour session than Free, but does not publish a fixed message count because usage depends on message length, attachments and model. Chat, Cowork and **Claude Code** all draw from the same pool, so a long coding session leaves less room for chat.\n\nIf you run out, you can wait for the reset, upgrade to Max ($100) or Ultra ($200), or turn on **usage credits** billed at standard API rates. Keep an eye on that last option: it keeps you working without changing plans, but a long session after the cap can cost real money. Claude Pro also includes Research, Projects, and the newly added Claude Design, Slides and Docs.\n\n**Best for:** people who write long documents, analyse large files, or want Claude Code in the same subscription as their chat.\n\n## 3. Google AI Pro — the bundle with 5 TB of storage\n\nGoogle's plan costs **$19.99 a month or $199.99 a year** and has changed more often than the others. Since November 18, 2026 the Gemini app runs **Gemini 4 Neon**, and Pro includes Gemini 4 Hydrogen; Carbon is Ultra-only. Google describes the limits as compute-based, refreshing every five hours until you reach a weekly limit, with Pro getting **4x the standard limits**.\n\nThe bundle is where Google AI Pro wins. It includes **5 TB of storage shared across Gmail, Drive and Photos**, family sharing with up to five others, **YouTube Premium Lite**, Google Home Premium Standard, 1,000 Flow credits, **$10 a month in Google Cloud credits**, 200 Google Colab compute units per month and entry-level Google Antigravity rate limits. Google raised Pro's storage to 5 TB in April 2026 without raising the price.\n\nThere is no pay-as-you-go top-up on Google AI Pro; the route past the cap is an upgrade to **AI Ultra from $99.99 a month**. If you already pay for Google storage or YouTube, the bundle can make the $20 feel smaller than the headline price suggests.\n\n**Best for:** people who live in Gmail, Docs and Google Photos, want 1M-token context, or would pay for cloud storage anyway.\n\n## Which $20 plan should you pick?\n\n- **Pick ChatGPT Plus** if most of your use is chatting, drafting and quick research, and you want a coding agent (Codex) inside the same plan without strict message counting on plain chat.\n- **Pick Claude Pro** if you work with long documents or code, or want Claude Code — and accept that chat and coding share one five-hour/weekly pool.\n- **Pick Google AI Pro** if storage, YouTube and Google Workspace integration matter as much as the assistant, or if you need 1M tokens of context.\n- **Pick none of them yet** if you only ask a few questions a day. The free tiers of all three still work for light use, as we explain in our [comparison of free AI meeting note takers](/posts/best-free-ai-meeting-note-takers-2027/).\n\n## What happens when you hit the limit?\n\nAll three plans let you wait for the reset, upgrade or pay for extra usage, but only ChatGPT Plus keeps plain text chat going. Claude Pro and Google AI Pro count every chat toward their ceilings.\n\n| | ChatGPT Plus | Claude Pro | Google AI Pro |\n| --- | --- | --- | --- |\n| Everyday text chat | Unlimited, subject to guardrails | Counts toward limits | Counts toward limits |\n| When you hit a cap | Running turn can finish, then wait for reset | Wait for reset (see Settings > Usage) | Refreshes every 5 hours until the weekly limit |\n| Pay to keep going | Buy ChatGPT credits (Codex and Work) | Turn on usage credits at API rates | No top-up; upgrade to AI Ultra |\n\n## Frequently asked questions\n\n### Is ChatGPT Plus still unlimited in 2027?\n\nOpenAI lists everyday text chats as unlimited on every plan, subject to abuse guardrails. Uploads, image creation, deep research, Codex and ChatGPT Work are capped per five-hour window and may also have weekly limits.\n\n### Does Claude Pro include Claude Code?\n\nYes. Claude Pro includes Claude Code, and chat, Cowork and Claude Code all draw from the same five-hour and weekly usage pool.\n\n### How much Google storage comes with Google AI Pro?\n\n5 TB shared across Gmail, Drive and Photos, with family sharing for up to five others. That is in addition to YouTube Premium Lite and the other Google extras in the plan.\n\n### Which plan has the largest context window?\n\nClaude Pro and Google AI Pro both list up to 1M tokens, depending on the model. ChatGPT Plus lists 54K tokens on Instant models and 256K on reasoning models.\n\n### Is there a cheaper annual option?\n\nClaude Pro is $200 a year (about $17 a month) and Google AI Pro is $199.99 a year (about $16.67 a month). ChatGPT Plus has no annual web plan, so it costs $240 a year.\n\n### Can I share a plan with family?\n\nGoogle AI Pro includes family sharing with up to five others. ChatGPT Plus and Claude Pro are individual plans; OpenAI sells Business plans separately and Anthropic sells Team plans. Check each provider's current family or team terms before sharing an account.\n\n### Do these plans include API access?\n\nNo. The $20 plans cover the chat apps and their bundled agents. Developer API usage is billed separately by the token on each provider's platform, and Anthropic's Claude Max plan is the exception that includes a monthly allowance of API credits.\n\n*Prices, model names and plan limits were checked against OpenAI, Anthropic and Google's own pages on December 25, 2026. Vendors change limits frequently, so confirm on the provider's pricing page before subscribing.*",
+    "sources": [
+      {
+        "label": "OpenAI — ChatGPT pricing and plans",
+        "url": "https://chatgpt.com/pricing/"
+      },
+      {
+        "label": "OpenAI — ChatGPT help centre (plans and models)",
+        "url": "https://help.openai.com/"
+      },
+      {
+        "label": "Anthropic — Claude pricing",
+        "url": "https://claude.com/pricing"
+      },
+      {
+        "label": "Anthropic — Claude help centre (usage limits and credits)",
+        "url": "https://support.claude.com/"
+      },
+      {
+        "label": "Google — Google AI plans",
+        "url": "https://one.google.com/about/plans"
+      },
+      {
+        "label": "Google — Gemini subscriptions",
+        "url": "https://gemini.google/subscriptions/"
+      },
+      {
+        "label": "Google — Gemini apps help (usage limits)",
+        "url": "https://support.google.com/gemini/"
+      }
+    ],
+    "related": [
+      "best-free-ai-meeting-note-takers-2027",
+      "best-free-ai-coding-assistants-vs-code-2027",
+      "best-free-ai-presentation-makers-2027"
+    ]
+  },
+  {
+    "slug": "best-free-ai-meeting-note-takers-2027",
+    "title": "Best Free AI Meeting Note Takers in 2027: Free Plan Limits Compared",
+    "category": "ai-tools",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "order": 9,
+    "featured": false,
+    "author": "StackBrief Editorial Team",
+    "description": "Fathom, Otter, Fireflies, Notta, tl;dv and Granola compared by what their free plans really include: monthly minutes, meeting length, history and AI summaries.",
+    "excerpt": "The free plan you choose decides whether a one-hour call fits. We compared the published limits of the main free AI note takers and matched each one to a workload.",
+    "cover": "assets/images/cover-ai-meeting-notes.jpg",
+    "cover_alt": "A laptop on a meeting table with a video call open",
+    "cover_credit": "Pixabay",
+    "tags": [
+      "AI meeting notes",
+      "Otter.ai",
+      "Fireflies",
+      "Fathom",
+      "Notta",
+      "productivity"
+    ],
+    "summary": [
+      "Fathom Free offers unlimited recordings, unlimited storage and instant AI summaries, with advanced summaries on the first 5 calls a month.",
+      "Otter Basic gives 300 minutes a month but caps each conversation at 30 minutes and keeps only the 25 most recent conversations.",
+      "Fireflies Free has unlimited transcription when Auto-join is on, a 2-hour per-meeting limit and 400 minutes of storage per team.",
+      "Notta Free's 120 monthly minutes come with a 3-minute per-conversation cap, which rules out full meetings."
+    ],
+    "body": "AI note takers all advertise a free plan, and most of those plans are far smaller than the headline number suggests. The number that matters is not the monthly minute total — it is the **per-meeting cap**, because a single 60-minute call can use up a plan or hit a wall halfway through.\n\nThis guide compares the published free-plan limits of the main tools, checked on **December 25, 2026**. Every figure comes from the vendor's own pricing or help page; where a vendor does not state a limit, we say so.\n\n## Free AI meeting note takers at a glance\n\n| Tool | Free monthly allowance | Longest meeting | History kept | AI summaries |\n| --- | --- | --- | --- | --- |\n| Fathom | Unlimited recordings and transcriptions | Not stated | Unlimited, forever | Instant AI summaries every call; 5 advanced summaries a month |\n| Otter.ai Basic | 300 minutes a month | 30 minutes per conversation | 25 most recent conversations | Included; 20 AI chat queries a month |\n| Fireflies Free | Unlimited transcription with Auto-join; 3 transcriptions by default | 2 hours | 400 minutes of storage per team | 20 one-time AI credits |\n| Notta Free | 120 minutes a month | 3 minutes per conversation | Not stated | 10 AI summaries a month |\n| tl;dv Free | No limit on recordings or transcripts | Not stated | 3 months | Automatic notes on the first 10 meetings |\n| Granola Basic | No meeting count stated | Not stated | 30 days | Included |\n| Noota Free | Unlimited with calendar auto-join; 300 minutes otherwise | Not stated | 1 month | 10 AI credits a month |\n| Read AI Free | Not stated | 1 hour | Not stated | Included |\n\n## 1. Fathom — the most generous free plan for calls\n\nFathom's free plan reads **\"Unlimited recordings + transcriptions\"**, with no meeting-length ceiling stated, unlimited storage kept until you delete it, and instant AI summaries on every call. The catches are narrower than they sound: advanced summary templates work only on your first **5 calls each month**, and AI action items are a paid feature.\n\nThe free plan records through a bot that joins Zoom, Google Meet and Microsoft Teams calls; a Mac app without a bot is in beta. New accounts get 30 days of Premium first. When you sign up with a Gmail, Yahoo or Outlook address, Fathom asks that you have a Zoom, Meet or Teams meeting on your calendar in the next seven days. Premium starts at $16 a month billed yearly ($20 monthly).\n\n**Best for:** people who live in video meetings and want unlimited free recordings with summaries.\n\n## 2. Otter.ai Basic — 300 minutes, but short meetings only\n\nOtter's Basic plan gives **300 transcription minutes a month** per user with no rollover, but caps each conversation at **30 minutes** and keeps only the **25 most recent conversations**. Meetings, live recordings and imports all share the same minutes, and deleted conversations still count toward usage. You can import 3 files in total on the free plan.\n\nAI Chat is limited to **20 queries a month (3 per conversation)**. Summaries are included without a stated count. Past 30 minutes the recording continues, but you only see the first 30 minutes of transcript. Pro starts at $8.33 a month billed yearly ($16.99 monthly).\n\n**Best for:** short English calls, interviews and voice memos — not hour-long meetings.\n\n## 3. Fireflies.ai Free — unlimited transcription with conditions\n\nSince September 1, 2026 new free accounts get **3 transcriptions by default**, or unlimited transcriptions if you turn on the **Auto-join calendar meetings** toggle. The per-meeting recording limit is **2 hours**, which fits most calls, and storage is **400 minutes per team** — about seven hours of meetings before you must delete old ones or upgrade.\n\nAI summaries come from AI credits: 20 one-time credits, with initial grants of 3 on the website, 5 through the Chrome extension and 10 in the mobile app. Paid Pro starts at $10 per seat a month billed yearly ($18 monthly).\n\n**Best for:** teams that are happy to let the bot auto-join calendar meetings.\n\n## 4. Notta Free — the 3-minute cap is the catch\n\nNotta Free looks large on paper: **120 transcription minutes a month, 50 file uploads and 10 AI summaries**. The limit that decides it is the **3-minute per-conversation cap**. Notta's FAQ confirms free users can view only the first 3 minutes of a transcript. Export is a Pro feature.\n\nPro costs $13.49 a month ($8.17 a month billed yearly) and raises the allowance to 1,800 minutes a month with recordings up to five hours.\n\n**Best for:** short voice notes and clips only. For full meetings, skip the free tier.\n\n## 5. tl;dv, Granola and the rest\n\n**tl;dv Free** places no limit on recordings and transcripts, gives automatic AI notes on the first **10 meetings** and keeps history for 3 months. **Granola Basic** is a Mac/desktop note taker with no stated meeting count on its pricing page, but keeps only **30 days of meeting history**. **Noota Free** is unlimited when you connect a calendar and join all meetings; otherwise it gives 300 minutes a month with 1 month of storage and 10 AI credits. **Read AI Free** allows meetings up to **1 hour**. **AiNote Free** gives 300 minutes shared across the workspace, 60 minutes per recording, no summaries on free, and says data may be used for training.\n\nIf you need transcription of uploaded audio files rather than live meetings, see our comparison of [free AI transcription tools](/posts/best-free-ai-transcription-tools-2027/). And if you are still deciding whether to pay for any AI plan at all, our [ChatGPT Plus vs Claude Pro vs Google AI Pro breakdown](/posts/chatgpt-plus-vs-claude-pro-vs-google-ai-pro-2027/) covers what $20 buys.\n\n## How to set up free meeting notes in about 10 minutes\n\n1. **Pick the tool that matches your meeting length.** Fathom Free for hour-long calls, Otter Basic for short ones, Fireflies Free if you are happy with auto-join.\n2. **Create the account with the calendar you actually use.** Fathom asks for a Zoom, Meet or Teams meeting in the next seven days if you sign up with a Gmail, Yahoo or Outlook address.\n3. **Connect your calendar** so the note taker knows which meetings to join. In Fireflies, turn on the **Auto-join calendar meetings** toggle — that is what unlocks unlimited transcription on the free plan.\n4. **Check how the bot appears.** Most tools join as a visible participant named after the app. Tell attendees in advance, or use a desktop note taker that does not join as a participant where one is available.\n5. **Open the note the same day and fix the summary while it is fresh.** Free plans often limit history: 30 days on Granola Basic, 3 months on tl;dv, 25 conversations on Otter Basic.\n6. **Watch the storage number.** Fireflies Free keeps 400 minutes per team, so delete old meetings before you run out.\n\n## What the headline numbers hide\n\n- **A monthly minute total is not a per-meeting allowance.** Otter's 300 minutes disappear quickly if your calls run long, because the transcript stops at 30 minutes.\n- **\"Unlimited\" often has a condition.** Fireflies needs Auto-join turned on; Fathom's unlimited recordings still limit advanced summaries to 5 calls a month.\n- **History limits matter for search.** A note you cannot search later is just a summary. If you need a searchable archive, export or use a paid plan.\n- **AI credits are one-time on some plans.** Fireflies' 20 credits do not refill, so use summaries where they matter.\n\n## How to choose in one minute\n\n- **Hour-long meetings, no budget:** Fathom Free, or Fireflies Free with Auto-join turned on.\n- **Short calls under 30 minutes:** Otter Basic (300 minutes a month).\n- **You already use Zoom or Google Meet's built-in notes:** check those first — they are free with paid plans and often enough.\n- **Anything with a 3-minute cap (Notta) or 30-day history (Granola):** fine for notes, not for a searchable archive.\n\n## Frequently asked questions\n\n### Which free AI note taker has no meeting limit?\n\nFathom Free advertises unlimited recordings and transcriptions with no meeting-length ceiling and unlimited storage. Fireflies Free is unlimited for transcription when Auto-join calendar meetings is turned on, but storage is 400 minutes per team.\n\n### Can I record a 1-hour meeting on a free plan?\n\nYes with Fathom, Fireflies (2-hour limit), Read AI (1-hour limit) or tl;dv. Otter Basic stops the transcript at 30 minutes and Notta Free at 3 minutes.\n\n### Do free AI note takers use my meeting audio for training?\n\nPolicies differ by vendor and plan. Check the vendor's privacy page before uploading confidential calls; AiNote's free plan, for example, states that data may be used for training.\n\n### What happens when I hit the free limit?\n\nMost tools either stop transcribing, let you wait for next month's allowance, or let you delete old meetings to free storage. Upgrades start around $8–$10 a month for Otter, Fireflies and Notta.\n\n### Do AI note takers join meetings as a bot?\n\nMost do, including Fathom on Windows and Teams calls, Otter's bot and Fireflies' bot. Some offer a desktop app without a bot, such as Fathom's Mac app in beta and Fireflies' desktop app. Check which one your plan uses before a client call.\n\n### Is it legal to record a meeting with an AI note taker?\n\nRules differ by country and by whether all parties must consent. The practical approach is to say at the start of the call that a note taker is recording and to ask for agreement. For confidential or legal calls, check your employer's policy first.\n\n### Can I export the notes?\n\nFree-plan exports vary: Otter Basic exports TXT and MP3, while some tools keep export behind Pro. Check the export line on the pricing page before you build a habit around a tool.\n\n*Free-plan limits were checked against each vendor's pricing or help page on December 25, 2026. Free tiers change often — confirm on the vendor's page before relying on a number.*",
+    "sources": [
+      {
+        "label": "Otter.ai — Pricing and free plan",
+        "url": "https://otter.ai/pricing"
+      },
+      {
+        "label": "Fireflies.ai — Pricing",
+        "url": "https://fireflies.ai/pricing"
+      },
+      {
+        "label": "Fathom — Pricing",
+        "url": "https://www.fathom.video/pricing"
+      },
+      {
+        "label": "Notta — Pricing",
+        "url": "https://www.notta.ai/en/pricing"
+      },
+      {
+        "label": "tl;dv — Pricing",
+        "url": "https://tldv.io/pricing/"
+      },
+      {
+        "label": "Granola — Pricing",
+        "url": "https://www.granola.ai/pricing"
+      },
+      {
+        "label": "Read AI — Pricing",
+        "url": "https://www.read.ai/pricing"
+      }
+    ],
+    "related": [
+      "best-free-ai-transcription-tools-2027",
+      "chatgpt-plus-vs-claude-pro-vs-google-ai-pro-2027",
+      "best-free-ai-presentation-makers-2027"
+    ]
+  },
+  {
+    "slug": "best-free-ai-transcription-tools-2027",
+    "title": "Best Free AI Transcription Tools in 2027: Free Minutes and File Limits",
+    "category": "ai-tools",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "order": 8,
+    "featured": false,
+    "author": "StackBrief Editorial Team",
+    "description": "TurboScribe, Otter, Notta, Descript, Rev and local Whisper compared by free minutes, per-file caps, exports and privacy. Which free transcription plan fits your workload.",
+    "excerpt": "A free transcription plan is only as good as its per-file cap. Here are the real limits of TurboScribe, Otter, Notta, Descript, Rev and Whisper — and which one suits long recordings.",
+    "cover": "assets/images/cover-ai-transcription.jpg",
+    "cover_alt": "Headphones and a microphone on a desk beside a laptop",
+    "cover_credit": "Pixabay",
+    "tags": [
+      "AI transcription",
+      "Whisper",
+      "TurboScribe",
+      "Otter.ai",
+      "Notta",
+      "audio to text"
+    ],
+    "summary": [
+      "TurboScribe Free allows 3 files a day up to 30 minutes each, the most generous daily upload allowance among account-based plans.",
+      "Otter Basic gives 300 minutes a month but caps each conversation at 30 minutes and allows 3 file imports in total.",
+      "Notta Free's 120 monthly minutes come with a 3-minute per-conversation cap and exports locked behind Pro.",
+      "Whisper is free and unlimited if you run it locally on your own computer, with no per-file cap and your audio never leaves the machine."
+    ],
+    "body": "Transcription tools sell monthly minute totals, but the limit that breaks a real job is the **per-file cap**. A plan with 300 minutes a month is useless for a 60-minute interview if it stops at 30 minutes.\n\nBelow are the free plans of the main AI transcription tools, checked against vendor pricing and help pages on **December 25, 2026**. Prices are in US dollars.\n\n## Free AI transcription tools compared\n\n| Tool | Free allowance | Longest file | Exports on free | Main catch |\n| --- | --- | --- | --- | --- |\n| TurboScribe | 3 files a day, up to 30 minutes each | 30 minutes | DOCX, PDF, SRT, VTT, TXT | Lower-priority queue; a small banner line in TXT |\n| Otter Basic | 300 minutes a month | 30 minutes per conversation | TXT, MP3 | 3 file imports in total; only 25 recent conversations visible |\n| Notta Free | 120 minutes a month | 3 minutes per conversation | Pro only | 3-minute cap; 50 uploads a month |\n| Descript Free | 60 minutes a month | 1 media hour | Not stated on the pricing page | Metered on upload |\n| Rev Free | 45 minutes a month | Not stated | Not stated | English only; 5 files at a time |\n| HappyScribe | 10 minutes, one-time | 10 minutes total | — | One-off trial |\n| Whisper (local) | Unlimited | None | TXT, SRT, VTT | Needs Python, ffmpeg and your own computer |\n| MacWhisper Free | Unlimited on your Mac | None | SRT, VTT, DOCX, PDF and more | One file at a time; speaker recognition and some models are Pro |\n\n## 1. TurboScribe — best free allowance for uploaded files\n\nTurboScribe is built around files rather than meetings: **3 transcripts a day, each file up to 30 minutes**, one upload at a time, at lower priority in the queue. Three 30-minute files a day adds up to about 90 minutes daily, the most generous account-based free allowance in the category.\n\nIt supports 98+ languages, speaker labels and exports including DOCX, SRT and VTT, with a small free-tier banner line in TXT exports. The constraint is the 30-minute ceiling: a 60-minute interview has to be split into two files before upload. Unlimited costs $20 a month, or $10 a month billed yearly, with files up to 10 hours.\n\n**Best for:** short files every day — voice memos, classes, short interviews.\n\n## 2. Otter Basic — good for short English calls\n\nOtter's Basic plan gives **300 minutes a month, no rollover, 30 minutes per conversation** and **3 file imports in total** for the life of the account. Only the **25 most recent conversations** are visible, and you get 20 AI chat queries a month. It covers 17 languages and exports TXT and MP3.\n\nOtter is strongest when you record live meetings rather than upload recordings. Pro starts at $8.33 a month billed yearly ($16.99 monthly).\n\n**Best for:** short meetings and calls you record in Otter itself.\n\n## 3. Notta Free — looks generous, stops at 3 minutes\n\nNotta Free gives **120 transcription minutes a month, 50 file uploads and 10 AI summaries**. The per-conversation cap of **3 minutes** is the catch: free users can see only the first 3 minutes of a transcript, and export is a Pro feature. Pro costs $13.49 a month ($8.17 a month billed yearly) for 1,800 minutes a month and recordings up to five hours.\n\n**Best for:** clips and voice notes. Not for full interviews or lectures.\n\n## 4. Descript, Rev and HappyScribe — small trials\n\n**Descript Free** includes **60 minutes a month** of transcription (1 media hour), metered on upload; it is best known for editing audio and video by editing the transcript. Hobbyist starts at $16 a month. **Rev Free** gives **45 minutes a month**, English only, up to 5 files at a time. **HappyScribe** offers a **10-minute one-time** trial.\n\nThese are taste tests: enough to check accuracy on your own audio, not enough to live on.\n\n## 5. Whisper and MacWhisper — unlimited and private if you run it yourself\n\nOpenAI's **Whisper** is released under the MIT License — code and weights — so running it on your own computer costs nothing per minute and has **no minute counter or file cap**. You need Python and ffmpeg; the model size decides the hardware, from about 1 GB of video memory for tiny to about 10 GB for large. Your audio never leaves the machine, which matters for confidential interviews.\n\n**MacWhisper Free** wraps the same models in a native Mac app with an editor and exports; the free version covers most daily needs, while automatic speaker recognition, batch transcription and the fastest models are in Pro. The hosted OpenAI API is a different product: **gpt-transcribe costs $0.0045 a minute** (about $0.27 an hour), and the older Whisper API row is listed as deprecated at $0.006 a minute.\n\n**Best for:** long recordings, sensitive audio, or high volume — if you are comfortable with a command line or a Mac app.\n\n## Uploading a file or recording live\n\nMost free transcription plans are built for one of two jobs, and picking the wrong type wastes your allowance.\n\n**Uploading a finished file.** If you already have an MP3, WAV or MP4 — a lecture, an interview, a voice memo — you want a tool that counts files or minutes per upload. TurboScribe Free fits this job best (3 files a day, 30 minutes each), with Whisper local for anything longer. Meeting tools such as Fathom Free are not built for uploaded files and usually will not accept them.\n\n**Recording a live call.** If the audio comes from Zoom, Google Meet or Teams, a meeting note taker that joins the call is more useful than an upload tool: Fathom Free records and transcribes without a metering cap, and Otter Basic covers short English calls. See our [AI meeting note taker comparison](/posts/best-free-ai-meeting-note-takers-2027/) for those limits.\n\n**Live microphone, no file.** Google Docs voice typing is free with a Google account, works in Chrome, Edge and Safari and has no stated cap, but it only works on a live microphone and cannot open an audio file.\n\n## Five habits for a clean transcript\n\n1. **Split long recordings before upload.** A 60-minute interview on TurboScribe has to be cut into two files, because the free cap is 30 minutes. Cut at a quiet moment, not mid-sentence.\n2. **Use a quiet room and one speaker at a time.** Transcript quality tracks audio quality. A cheap headset microphone beats a phone across a table.\n3. **Say names once at the start.** Speaker labels are much more accurate when the tool hears each voice introduce itself.\n4. **Keep the original audio.** Every transcript has errors — keep the recording until you have checked names and numbers against it.\n5. **Check the export formats on the free plan.** TurboScribe gives DOCX, SRT and VTT; Notta locks export behind Pro; Otter Basic gives TXT and MP3.\n\n## How to choose\n\n- **Daily short files:** TurboScribe Free.\n- **Live meetings:** Fathom Free (see our [AI meeting note taker comparison](/posts/best-free-ai-meeting-note-takers-2027/)) or Otter Basic for short English calls.\n- **Long or private recordings:** Whisper locally or MacWhisper Free.\n- **One-off file, no account:** Riverside's free web transcriber (all text assigned to one speaker).\n\nIf you are weighing whether to pay for a general AI subscription that includes uploads and transcription, our [ChatGPT Plus vs Claude Pro vs Google AI Pro comparison](/posts/chatgpt-plus-vs-claude-pro-vs-google-ai-pro-2027/) covers the $20 tier.\n\n## Frequently asked questions\n\n### Which free transcription tool has the highest limit?\n\nTurboScribe Free allows about 90 minutes a day (three 30-minute files) with no monthly pool. Whisper run locally has no limit at all, because your computer does the work.\n\n### Is Whisper really free?\n\nYes, the open-source Whisper code and model weights are released under the MIT License. You pay only for your own hardware and electricity. The hosted API is a separate paid service at about $0.0045 a minute for gpt-transcribe.\n\n### Can I transcribe a 1-hour recording for free?\n\nYou can with Whisper locally or MacWhisper Free. Account-based free plans cap files at 30 minutes (TurboScribe, Otter) or 3 minutes (Notta). TurboScribe makes you split a 60-minute file into two uploads.\n\n### Which free tool exports SRT subtitles?\n\nTurboScribe Free exports SRT and VTT, and Whisper/MacWhisper can output SRT and VTT too. Notta locks export behind Pro, and Otter Basic exports TXT and MP3.\n\n### Do these tools transcribe Korean and other languages?\n\nTurboScribe lists 98+ languages and Whisper is multilingual. Otter Basic covers 17 languages. Rev Free is English only. Check the vendor's language list for your language before uploading a long file.\n\n### How accurate is AI transcription?\n\nAccuracy depends on audio quality, accents and background noise more than on the tool. The main practical risk is names, numbers and dates. Always check those against the recording.\n\n### Do free transcription tools use my audio for training?\n\nPolicies differ by vendor. Local Whisper and MacWhisper never send your audio anywhere. For cloud tools, read the privacy page before uploading confidential recordings.\n\n### Can I edit the transcript?\n\nOtter, Descript and TurboScribe let you edit text after transcription; Descript is built around editing audio by editing the transcript. Free plans may limit how many files you can re-edit or export.\n\n*Free-plan details were checked against vendor pricing and help pages on December 25, 2026. Limits change often — confirm on the vendor's page before relying on a number.*",
+    "sources": [
+      {
+        "label": "TurboScribe — Pricing",
+        "url": "https://turboscribe.ai/pricing"
+      },
+      {
+        "label": "Otter.ai — Pricing",
+        "url": "https://otter.ai/pricing"
+      },
+      {
+        "label": "Notta — Pricing",
+        "url": "https://www.notta.ai/en/pricing"
+      },
+      {
+        "label": "Descript — Pricing",
+        "url": "https://www.descript.com/pricing"
+      },
+      {
+        "label": "Rev — Pricing",
+        "url": "https://www.rev.com/pricing"
+      },
+      {
+        "label": "OpenAI — Whisper (open-source speech recognition)",
+        "url": "https://github.com/openai/whisper"
+      },
+      {
+        "label": "OpenAI — API pricing (audio transcription)",
+        "url": "https://openai.com/api/pricing/"
+      }
+    ],
+    "related": [
+      "best-free-ai-meeting-note-takers-2027",
+      "best-free-ai-pdf-tools-2027",
+      "chatgpt-plus-vs-claude-pro-vs-google-ai-pro-2027"
+    ]
+  },
+  {
+    "slug": "best-free-ai-presentation-makers-2027",
+    "title": "Best Free AI Presentation Makers in 2027: What You Can Export Free",
+    "category": "ai-tools",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "order": 7,
+    "featured": false,
+    "author": "StackBrief Editorial Team",
+    "description": "Gamma, Canva, SlidesAI, Prezi, Pitch and Presentations.AI compared: free credits, slide caps, export formats and watermarks — which free AI slide maker lets you keep the file.",
+    "excerpt": "Many free AI slide makers let you make a deck but not download it. Here is who gives you a real PowerPoint or PDF file for $0, and what badge or credit cap comes with it.",
+    "cover": "assets/images/cover-ai-presentations.jpg",
+    "cover_alt": "A presentation slide shown on a screen in a meeting room",
+    "cover_credit": "Pixabay",
+    "tags": [
+      "AI presentations",
+      "Gamma",
+      "Canva",
+      "SlidesAI",
+      "PowerPoint",
+      "slides"
+    ],
+    "summary": [
+      "Gamma gives 400 one-time credits, up to 10 slides per prompt and exports to PDF, PPTX, PNG and Google Slides — with a small 'Made with Gamma' badge.",
+      "Canva Free has a limited monthly AI allowance shared across its AI tools, no published number, but exports PowerPoint and PDF without a watermark on free items.",
+      "SlidesAI Free gives 200 AI credits a month; a 10-slide deck uses about 105 credits, so the free allowance is roughly one deck a month.",
+      "Prezi, Visme, Genially and Decktopus offer no free download at all — you can present online but not keep the file."
+    ],
+    "body": "AI slide makers have a simple trap: many let you generate a presentation for free but ask for money the moment you download it. If you need a PowerPoint file for a class, a client or an interview, check the export line before you spend time on a draft.\n\nThese are the free plans of the main AI presentation tools, checked on **December 25, 2026** against each vendor's own pricing page. Prices are in US dollars.\n\n## Free AI presentation makers at a glance\n\n| Tool | Free allowance | Export on free | Badge or watermark |\n| --- | --- | --- | --- |\n| Gamma | 400 credits once, no refill; up to 10 slides per prompt | PDF, PPTX, PNG, Google Slides | \"Made with Gamma\" badge on PDF and PPTX |\n| Canva | Limited monthly AI allowance (no number published) | PPTX, PDF, PNG, JPG, MP4 | Watermark on Pro items; none on free items |\n| SlidesAI | 200 AI credits a month; about 1 deck | PPTX, PDF, Google Slides | Small badge |\n| Prezi | 500 AI credits; up to 14 slides | Present and share by link only | Prezi watermark |\n| Pitch | 100 AI credits once | Branded PDF only | Branded PDF and embeds |\n| Presentations.AI | 200 credits; up to 20 slides | PowerPoint and PDF | Unbranded public links on Starter |\n\n## 1. Gamma — the fastest draft deck, with a one-time credit pool\n\nGamma gives every new account **400 credits at signup that do not refill**, credits for each slide and image, and one prompt can make **up to 10 slides**. Manual edits after generation are free; asking the AI to redo a slide costs credits again. Free accounts can export to **PDF, PPTX, PNG and Google Slides**, with a small **\"Made with Gamma\" badge on PDF and PPTX exports**. Printing from your own browser while signed in does not add the badge, according to Gamma's help centre.\n\nThe credits are meant as a starter pool: once they are gone you can invite friends (200 credits each) or move to Plus at **$9 per seat a month billed yearly ($108 a year)**, which removes the badge. For a single presentation, 400 credits is usually enough. For weekly decks, it runs out quickly.\n\n**Best for:** one clear, illustrated draft deck where a small badge is acceptable.\n\n## 2. Canva — best if you want design control and a clean file\n\nCanva's free plan still includes a **limited monthly AI allowance shared by all its AI tools**; the pricing page no longer publishes a number (in September it said 20 uses a month), and a large presentation uses more of it. What you get is the full drag-and-drop editor, a very large template and stock library, and **exports to PPTX, PDF, PNG, JPG and MP4**.\n\nThe watermark rule is specific: premium elements and templates carry a watermark for free users, while designs built from free content export clean. Canva's AI slide generator can pull in premium elements on its own, so check the download preview before you submit. Canva Pro is $144 a year.\n\n**Best for:** people who like choosing a template and finishing the layout by hand.\n\n## 3. SlidesAI — a PowerPoint add-on with a monthly credit\n\nSlidesAI gives **200 AI credits a month**. On its default model, a 10-slide presentation uses about **105 credits**, plus 2 for each AI image, so the free allowance is roughly **one deck a month**. Free decks are capped at 10 slides, generated from up to 2,500 characters of text per message. Exports cover PPTX, PDF and Google Slides, with a small badge; importing a PDF is a paid feature. Paid plans start at $10 a month billed yearly.\n\n**Best for:** Google Slides or PowerPoint users who already have text and want a quick outline turned into slides.\n\n## 4. Prezi, Pitch, Presentations.AI and the rest\n\n- **Prezi** gives 500 AI credits (up to 14 slides per presentation) and lets you present by link, but PDF and PowerPoint export are paid, and the free deck carries a Prezi watermark.\n- **Pitch** gives 100 one-time AI credits and only branded PDF export on Free; PowerPoint export is not included.\n- **Presentations.AI** gives 200 credits and up to 20 slides, with PowerPoint and PDF export.\n- **Napkin** exports PDF and PNG on free, with PowerPoint only a few times.\n- **Visme, Genially, Decktopus and Design.com** keep downloads for paid plans.\n- **Kimi** offers free monthly credits and accepts PDF, Word and Excel files.\n\n## Step by step: from prompt to PowerPoint in 10 minutes\n\n1. **Write the outline yourself first.** Five to seven bullet headings in a document beat a one-line prompt. Paste that text into the tool.\n2. **Pick a narrow template.** In Gamma, choose a clean theme before generating; in Canva, start from a free template so the AI does not pull in premium elements.\n3. **Generate a small deck first.** Ten slides per prompt is the free cap on Gamma and SlidesAI. Ask for the rest only after you see the structure.\n4. **Fix the text by hand.** Manual edits are free in Gamma and Canva and do not spend credits.\n5. **Check the download preview before exporting.** Look for the badge and for premium stock images that would add a watermark.\n6. **Export to the format you actually need.** PPTX if the deck will be edited; PDF if it will only be shown. Keep a PNG backup of key slides for social posts.\n\n## Global tips to keep the export clean\n\n- **Ask for a 10-slide cap.** Both Gamma and SlidesAI generate up to 10 slides per prompt on the free plan; a shorter deck uses fewer credits and reviews faster.\n- **Never pay to remove a badge on a one-off deck.** Browser printing from Gamma's editor avoids the badge; cropping the badge off a PDF is not worth the time.\n- **Check fonts after PPTX export.** Canva and Gamma both warn that a PPTX may look different in PowerPoint and may need the fonts installed.\n- **Keep the source text.** When the credits run out, the outline you wrote in step 1 is what lets you rebuild the deck in Canva by hand at no cost.\n- **Do not upload confidential material to a free AI tool** unless the vendor's privacy page says it is not used for training.\n\n## How to choose\n\n- **You need a .pptx file today:** Gamma (400 credits) or Presentations.AI (200 credits).\n- **You want a clean, editable file and will adjust by hand:** Canva Free.\n- **You work inside Google Slides:** SlidesAI.\n- **You only need to present online:** Prezi Free.\n- **You want a picture-heavy deck:** pair any of these with a [free AI image generator](/posts/best-free-ai-image-generators-commercial-use-2027/) that allows commercial use.\n\nIf you need meeting notes or recordings turned into an outline first, our [AI meeting note taker comparison](/posts/best-free-ai-meeting-note-takers-2027/) and [free AI transcription guide](/posts/best-free-ai-transcription-tools-2027/) cover the free plans.\n\n## Frequently asked questions\n\n### Can I download a free presentation as PowerPoint from Gamma?\n\nYes. Gamma Free exports to PPTX, PDF, PNG and Google Slides, with a small \"Made with Gamma\" badge on PDF and PPTX files. You can print from the browser without the badge while signed in.\n\n### Does Canva put a watermark on free presentations?\n\nOnly when the design uses premium elements or templates. Designs made from free content export to PPTX, PDF, PNG and JPG without a watermark. AI drafts can include premium elements, so check the download preview.\n\n### How many presentations do I get with SlidesAI Free?\n\nAbout one a month: 200 credits a month, and a 10-slide deck on the default model uses about 105 credits, plus 2 per AI image.\n\n### Which free AI slide maker has no catch?\n\nNone is completely catch-free. The closest are Gamma (400 credits, badge on export) and Canva (monthly AI allowance, watermarks only on Pro items). Both let you keep a real file for $0.\n\n### Can I remove the Gamma badge?\n\nOn the free plan the badge appears on PDF and PPTX exports. Printing from your own browser while signed in does not add the badge, according to Gamma's help centre. A paid Plus seat removes it from exports.\n\n### Does SlidesAI work with Google Slides?\n\nYes. SlidesAI exports to Google Slides, PPTX and PDF on the free plan, with a small badge. Importing a PDF for summarising is available on paid plans only.\n\n### Are AI-generated slides safe to use at work?\n\nThey are a draft. Fact-check every number and quote before presenting, remove any placeholder images, and avoid uploading confidential documents to free plans unless the vendor states the data is not used for training.\n\n### How many free decks can I make with Gamma?\n\nGamma gives 400 credits once at signup, and the number of decks depends on how many slides and images you generate. A one-prompt deck of up to 10 slides is the intended free use; credits never refill, but each referral adds 200.\n\n### Does Canva Free have a fixed number of AI uses?\n\nCanva no longer publishes a number. The free plan says it has a limited AI allowance shared by all Canva AI tools, reset each month, and a big presentation uses more of it than a short one.\n\n*Free-plan details were checked against vendor pricing and help pages on December 25, 2026. Credits and watermarks change, so confirm on the vendor's page before relying on a number.*",
+    "sources": [
+      {
+        "label": "Gamma — Pricing",
+        "url": "https://gamma.app/pricing"
+      },
+      {
+        "label": "Gamma — Help centre (exports and badge)",
+        "url": "https://help.gamma.app/"
+      },
+      {
+        "label": "Canva — Pricing",
+        "url": "https://www.canva.com/pricing/"
+      },
+      {
+        "label": "Canva — AI presentation maker",
+        "url": "https://www.canva.com/ai-presentation-maker/"
+      },
+      {
+        "label": "SlidesAI — Pricing",
+        "url": "https://www.slidesai.io/pricing"
+      },
+      {
+        "label": "Prezi — Pricing",
+        "url": "https://prezi.com/pricing/"
+      },
+      {
+        "label": "Pitch — Pricing",
+        "url": "https://pitch.com/pricing"
+      }
+    ],
+    "related": [
+      "best-free-ai-image-generators-commercial-use-2027",
+      "best-free-ai-meeting-note-takers-2027",
+      "best-free-ai-transcription-tools-2027"
+    ]
+  },
+  {
+    "slug": "best-free-ai-image-generators-commercial-use-2027",
+    "title": "Best Free AI Image Generators for Commercial Use in 2027",
+    "category": "ai-tools",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "order": 6,
+    "featured": false,
+    "author": "StackBrief Editorial Team",
+    "description": "Which free AI image generators let you sell what you make? Adobe Firefly, Canva, ChatGPT, Ideogram, Gemini, Recraft, Leonardo and local Stable Diffusion compared.",
+    "excerpt": "The free image looks great — until the terms say you cannot sell it. Here is which free tiers clearly allow commercial use, which do not, and which are contradictory.",
+    "cover": "assets/images/cover-ai-image-generators.jpg",
+    "cover_alt": "A drawing tablet and stylus on a creative workspace desk",
+    "cover_credit": "Pixabay",
+    "tags": [
+      "AI image generators",
+      "commercial use",
+      "Adobe Firefly",
+      "Canva",
+      "Ideogram",
+      "Stable Diffusion"
+    ],
+    "summary": [
+      "Free-plan commercial use is clearly allowed with Adobe Firefly (Adobe's own models), Canva, ChatGPT and Ideogram — each with its own catch.",
+      "Recraft's terms say free-tier images belong to Recraft and cannot be used commercially; Leonardo's help page and terms contradict each other.",
+      "Midjourney has no free plan; its cheapest plan is $10 a month.",
+      "Stable Diffusion 3.5 and FLUX are free for commercial use if you run them yourself, with revenue limits on Stable Diffusion."
+    ],
+    "body": "The image an AI generator makes looks the same whether or not you are allowed to sell it. For anyone who wants to use AI art for a print, a sticker pack, a YouTube thumbnail or a product photo, the terms are the part of the free plan that matters.\n\nThis comparison is based on each vendor's own terms, pricing and help pages read on **December 25, 2026**. It is general information, not legal advice — read the terms of the tool you actually use before selling.\n\n## Free AI image generators: commercial use at a glance\n\n| Tool | Free plan | Sell free-plan images? | Free images public? | Cheapest paid plan |\n| --- | --- | --- | --- | --- |\n| Adobe Firefly | Limited daily generations | Yes, for Adobe's own Firefly models | No | $9.99/mo |\n| Canva | Limited monthly AI allowance | Yes, you own the output | No | Pro $144/yr |\n| ChatGPT | \"Limited image creation\" | Yes, OpenAI assigns output to you | No | Go $8/mo (US) |\n| Google Gemini | Free with Nano Banana 3 (18+) | Google claims no ownership; no explicit commercial grant | No | AI Plus $4.99/mo (US) |\n| Ideogram | Weekly credits | Yes, including commercial | Yes, published to public feed | Plus $15/mo |\n| Leonardo.ai | 150 tokens a day | Conflicting terms | Yes | Essential $12/mo |\n| Recraft | Limited daily credits | No — Recraft owns them | Yes | Basic $12/mo |\n| Midjourney | None | — | Paid images public by default | Basic $10/mo |\n| Stable Diffusion 3.5 (local) | Free model | Yes, under $1M revenue | No, runs on your machine | Enterprise above $1M |\n| FLUX.1 schnell / FLUX.2 klein (local) | Free model | Yes, Apache 2.0 | No | — |\n\n## 1. Where free commercial use is clearly allowed\n\n**Adobe Firefly.** The FAQ on Adobe's Firefly plans page says outputs from Adobe's Firefly models are safe for commercial use, with no exception for the free plan. The free plan gives free daily generations with no published number. Two catches: Firefly also runs other companies' models (Google's Nano Banana, OpenAI's image model, FLUX), and Adobe says for partner models you are responsible for deciding whether the output suits your project — the clear yes covers Adobe's own models only. The IP indemnity is an enterprise add-on, not part of free or individual plans. Paid plans start at $9.99 a month.\n\n**Canva.** Canva's AI Product Terms (updated June 26, 2026) say \"you own your Output\" and you can use it for any lawful purpose, with no free-versus-paid distinction. The free plan has a limited monthly AI allowance shared across its tools, and if Canva mixes in its own stock content that element keeps its stock licence. Canva Pro is $144 a year.\n\n**ChatGPT.** OpenAI's terms of use (effective January 1, 2026) say you own the output and OpenAI assigns you its rights — free users included. Its content-creation FAQ confirms free-plan users can reprint, sell and merchandise their outputs. Free image generation is rate-limited with no published daily number. Since around May 2026 ChatGPT images carry C2PA metadata and an invisible watermark, which does not affect whether you can sell them but does mean the file can be identified as AI-generated. The Go plan is $8 a month in the US.\n\n**Ideogram.** Ideogram's terms say it claims no ownership and you may use outputs for commercial purposes, with no tier restriction. It is the strongest free option when your image contains text (a quote print or sticker). The catch is privacy: every free-plan image is published to Ideogram's public feed and can be remixed. Private generation starts on Plus at $15 a month.\n\n## 2. The one that is only \"mostly\" allowed\n\n**Google Gemini and Google Flow.** Google's terms of service (effective July 30, 2026) say Google will not claim ownership over generated content, but they do not include an explicit commercial resale grant the way OpenAI's FAQ does. In practice it reads as permission, but the wording is weaker. Since December 8, 2026, free users aged 18 and over can generate with **Nano Banana 3**, up to 4 images per prompt under compute-based limits that refresh every five hours; Google Flow gives free users up to 20 native 1K images a day with Nano Banana 3 plus a shared pool of up to 400 a day across Nano Banana 2.1 and Nano Banana 2 Lite. Gemini images carry an invisible SynthID watermark; the visible mark can be turned off in most countries.\n\n## 3. Where free commercial use is not allowed\n\n- **Recraft:** its terms (updated October 21, 2026) say free-tier assets are owned by Recraft, may not be sold, licensed or transferred and cannot be used commercially. Paid plans start at $12 a month.\n- **Leonardo.ai:** its pricing and help pages say free users can use images commercially, while its terms of service say ownership of free-tier outputs \"will vest in us upon creation\". When a help article and a contract disagree, the contract usually wins — do not sell from the free tier. Essential is $12 a month.\n- **Bing Image Creator / Copilot:** consumer Copilot is for personal use only, and the commercial rights for standalone Bing Image Creator remain unclear.\n- **Midjourney:** no free plan at all; cheapest is $10 a month.\n\n## 4. Free and yours, if you run it yourself\n\nIf you have a capable GPU, open models avoid the licensing question entirely. **Stable Diffusion 3.5** allows free commercial use under $1M a year in revenue (companies above that need a licence). **FLUX.1 schnell** and **FLUX.2 klein 4B** are released under Apache 2.0. Images run on your machine, so nothing is public.\n\nOne thing applies to every tool: \"you own the output\" is not the same as holding a copyright. The US Copyright Office's January 2025 report says copyright does not extend to purely AI-generated material, or material where a human did not have enough control over the expressive elements — a prompt alone is not enough control.\n\n## A simple checklist before you sell or publish\n\n1. **Check the plan, not the tool.** The same tool can allow commercial use on one plan and forbid it on another. Recraft and Leonardo are the clear examples on the free tier.\n2. **Pick the right model inside the app.** Adobe Firefly runs partner models (Google's Nano Banana, OpenAI's image model, FLUX) alongside Adobe's own. Adobe's clear commercial terms cover its own models only, and the app shows which model you selected.\n3. **Avoid public feeds for unreleased work.** Ideogram and Leonardo publish free-plan images to a public gallery; someone else can see or remix them before you list your product.\n4. **Save the terms you relied on.** Take a screenshot or PDF of the pricing page and terms on the day you generate the image. Vendors change terms quietly.\n5. **Disclose AI where the platform requires it.** C2PA metadata and invisible watermarks mean a file can be identified as AI-generated. Some platforms and countries require a label.\n6. **Keep a human in the loop.** A prompt alone is not enough control for copyright; meaningful human edits make the work more defensible and often look better.\n\n## How to choose\n\n- **Selling stock images or products:** Adobe Firefly (own models), ChatGPT or Canva.\n- **Text inside the image (stickers, quote prints):** Ideogram, but do not use it for unreleased designs because free images are public.\n- **You need privacy:** a local model (Stable Diffusion 3.5, FLUX) or a paid plan with private generation.\n- **You want slides to put the images in:** see our [free AI presentation maker comparison](/posts/best-free-ai-presentation-makers-2027/).\n\n## Frequently asked questions\n\n### Which free AI image generator allows commercial use?\n\nAdobe Firefly (for its own models), Canva, ChatGPT and Ideogram clearly allow commercial use on the free plan. Google Gemini is less explicit — Google says it will not claim ownership but does not spell out a commercial licence.\n\n### Can I sell images made with Recraft or Leonardo free?\n\nNo, not safely. Recraft's terms say free-tier images are owned by Recraft and cannot be used commercially. Leonardo's help pages and terms contradict each other, so avoid selling free-tier output.\n\n### Is Midjourney free?\n\nNo. Midjourney has no free plan; the cheapest plan is $10 a month, and paid images are public by default.\n\n### Do AI images have copyright?\n\nGenerally no, if the work is purely AI-generated. The US Copyright Office says copyright does not extend to purely AI-generated material or where a human did not have enough control over the expressive elements.\n\n### Can I use Gemini's free images for a paid product?\n\nGoogle says it will not claim ownership of generated content, but its terms do not include an explicit commercial resale grant comparable to OpenAI's FAQ. If you need a clear yes, use Firefly's own models, ChatGPT, Canva or Ideogram instead.\n\n### How many images can I make for free on Gemini?\n\nFree accounts aged 18 and over can generate up to 4 images per prompt with Nano Banana 3 (since December 8, 2026), under compute limits that refresh every five hours. Google Flow lists up to 20 native 1K images a day with Nano Banana 3 plus a shared pool of up to 400 a day for the older models.\n\n*Terms and free-tier limits were checked on December 25, 2026. This is general information, not legal advice; read the vendor's current terms before selling.*",
+    "sources": [
+      {
+        "label": "Adobe — Firefly plans and FAQ",
+        "url": "https://www.adobe.com/products/firefly/plans.html"
+      },
+      {
+        "label": "Canva — AI Product Terms",
+        "url": "https://www.canva.com/policies/ai-product-terms/"
+      },
+      {
+        "label": "OpenAI — Terms of use",
+        "url": "https://openai.com/policies/terms-of-use/"
+      },
+      {
+        "label": "OpenAI — How we use content and model outputs",
+        "url": "https://help.openai.com/"
+      },
+      {
+        "label": "Google — Terms of Service",
+        "url": "https://policies.google.com/terms"
+      },
+      {
+        "label": "Ideogram — Terms of service",
+        "url": "https://ideogram.ai/tos"
+      },
+      {
+        "label": "Recraft — Terms of service",
+        "url": "https://www.recraft.ai/terms"
+      },
+      {
+        "label": "US Copyright Office — Copyright and artificial intelligence, Part 2",
+        "url": "https://www.copyright.gov/ai/"
+      }
+    ],
+    "related": [
+      "best-free-ai-presentation-makers-2027",
+      "chatgpt-plus-vs-claude-pro-vs-google-ai-pro-2027",
+      "free-developer-credits-for-students-2027"
+    ]
+  },
+  {
+    "slug": "best-free-ai-coding-assistants-vs-code-2027",
+    "title": "Best Free AI Coding Assistants for VS Code and Cursor in 2027",
+    "category": "automation",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "order": 5,
+    "featured": false,
+    "author": "StackBrief Editorial Team",
+    "description": "GitHub Copilot Free, Google Antigravity, Devin Desktop (Windsurf), Cursor, Cline and Freebuff compared by published free limits, models and what happens when you run out.",
+    "excerpt": "Free AI coding has changed a lot: Gemini CLI's free tier ended, Windsurf became Devin Desktop, and Copilot Free still gives 2,000 completions. Here is what each free plan actually includes.",
+    "cover": "assets/images/cover-ai-coding-assistants.jpg",
+    "cover_alt": "A laptop screen showing code in a dark editor",
+    "cover_credit": "Pixabay",
+    "tags": [
+      "AI coding",
+      "GitHub Copilot",
+      "VS Code",
+      "Cursor",
+      "Cline",
+      "Antigravity"
+    ],
+    "summary": [
+      "GitHub Copilot Free gives 2,000 code completions a month plus a separate allowance of AI Credits for chat and agents, with auto model selection only.",
+      "Google's free coding access moved to Antigravity on June 18, 2026; Gemini CLI and Gemini Code Assist no longer serve free individual accounts.",
+      "Devin Desktop (formerly Windsurf) Free has unlimited Tab completions and inline edits with a light, unpublished agent quota.",
+      "Cline is free and open source with your own API key or local models; free hosted promotions have limits and new account sign-ups closed after the Replit acquisition."
+    ],
+    "body": "\"Free\" means several different things in AI coding right now: a vendor-hosted model with a monthly cap, an ad-funded allowance, a free editor that needs your own API key, or a limited-time promotion. Mixing them up leads to disappointment.\n\nThis comparison keeps them apart, using each vendor's own pricing or documentation checked on **December 25, 2026**.\n\n## Free AI coding assistants at a glance\n\n| Tool | Published free limit | Models on free | Card required |\n| --- | --- | --- | --- |\n| GitHub Copilot Free | 2,000 completions a month; limited chat and agent usage via AI Credits | Auto model selection only | No |\n| Google Antigravity | Baseline agent quota refreshed weekly (number unpublished); unlimited Tab | Gemini 4 Hydrogen, Gemini 3.8 Flash | Not stated |\n| Devin Desktop (Windsurf) Free | Unlimited Tab completions and inline edits; \"light\" agent quota; 2 concurrent sessions | Limited model availability | Not stated |\n| Cursor Free | \"Limited\" agent and chat requests (no number) | Cursor models (Grok, Composer) | Not stated |\n| Cline | Free open-source extension; you pay for inference with your own key or local models | Your own keys / free model options | No for the software |\n| Freebuff | Up to 30 h/day in the US, 1-hour sessions, unlimited messages | DeepSeek V4.1 Flash recommended | No |\n\n## 1. GitHub Copilot Free — the clearest numbers\n\nCopilot Free needs only a GitHub account and gives **2,000 inline code completions a month**, Copilot Chat in the IDE and on GitHub, agent mode, MCP support and an allowance of **GitHub AI Credits** for chat and agents. You are limited to **auto model selection**, so you cannot pick Claude or GPT yourself.\n\nSince June 1, 2026 GitHub bills chat and agents by tokens at each model's API rate, while code completions and Next Edit suggestions stay included in all plans and do not consume AI credits. That means your autocomplete cap and your chat budget are separate pools — useful, because 2,000 completions covers a hobby project or coursework but a full-time developer accepting suggestions all day will use it in two to three weeks. Verified students get **Copilot Student** with unlimited completions and an AI Credit allowance (see [free developer credits for students](/posts/free-developer-credits-for-students-2027/)).\n\n**Pick it if:** you use VS Code, Visual Studio or JetBrains and want free autocomplete with no card.\n\n## 2. Google Antigravity — where Google's free coding access went\n\nOn **June 18, 2026**, Gemini Code Assist and Gemini CLI stopped serving free individual accounts; Google points consumers to **Antigravity**, its agent-first coding app with an app, a CLI (`agy`), IDE extensions and a Python SDK. The $0 plan includes parallel background agents, subagents, browser use, scheduled tasks and unlimited Tab completions. The models are Gemini 4 Hydrogen and Gemini 3.8 Flash.\n\nThe catch is the quota wording: Google describes a **\"baseline agent quota refreshed weekly\"** with no published number, and says limits track capacity and the amount of work the agent does. Google also says usage limits \"are subject to modification\". Workspace accounts do not get the personal plans.\n\n**Pick it if:** you want a free agent that can run tasks in the background, and you can live with an unpublished weekly quota.\n\n## 3. Devin Desktop (formerly Windsurf) Free — unlimited Tab and inline edits\n\nCognition's editor, renamed from Windsurf on June 2, 2026, keeps the same IDE and features. The Free plan includes **unlimited Tab completions, unlimited inline edits**, a **light quota to code with agents** and limited model availability, with up to 2 concurrent sessions in Free mode. Pro is $20 a month, Max $200 and Team $80.\n\nMost free tiers cap autocomplete and give a few agent runs; Devin Desktop does the opposite, which suits people who mainly want fast suggestions while they type. Note the rename: the app binary is now called Devin, which can confuse IT allowlists.\n\n**Pick it if:** you mostly type code yourself and want unlimited suggestions.\n\n## 4. Cursor Free — small and quiet\n\nCursor's Free plan gives **\"limited\" agent and chat requests** with no published number, using Cursor's own models (Grok and Composer); third-party models are not included. It is best treated as a trial of the editor rather than a free tier you can plan a project around. Pro is $20 a month.\n\n## 5. Cline — free software, you bring the key\n\n**Cline** is an open-source (Apache 2.0) coding agent for VS Code, JetBrains and the terminal. Its pricing page says it is free for individual developers and you pay only for inference, with your own API keys or local models through Ollama — where the bill drops to zero. It asks for your approval before each action, which is a sensible default for an agent that can run terminal commands.\n\nTwo 2026 changes matter: Replit acquired Cline on **December 16, 2026**, and new Cline account sign-ups are closed; Cline's own hosted credits and ClinePass ($9.99) work only until **January 15, 2027**. The open-source extension with your own key remains the free route. **Freebuff** is another option that advertises free hosted usage: up to 30 hours a day in the US, 1-hour sessions and unlimited messages, but the hourly allowance drops to 5 hours elsewhere and the comparison is vendor-authored.\n\n## How to set up Copilot Free in VS Code\n\n1. **Install the GitHub Copilot extension** from the VS Code Extensions view or the marketplace, and sign in with your GitHub account.\n2. **Confirm the Free plan is active.** You do not need a credit card; the plans page carries a \"No credit card required\" line in the Free block. If you are a verified student, activate Copilot Student instead.\n3. **Keep model selection on Auto.** Copilot Free is limited to auto model selection, so you cannot pick Claude or GPT yourself.\n4. **Use the separate pools wisely.** Code completions (2,000 a month) do not consume AI Credits; chat and agents do. Write chat prompts that are specific to avoid wasting the credit allowance.\n5. **Enable agent mode for multi-file tasks** only when you can review the diff. Cline and Copilot both ask for approval before terminal commands when configured to do so.\n\n## What to do when the free quota runs out\n\n- **Completions run out:** switch to Devin Desktop Free for unlimited Tab completions, or use Cursor's limited plan. Completions reset each month on Copilot Free.\n- **AI Credits run out:** wait for the reset, use auto model selection, or connect Cline to your own API key or a local Ollama model.\n- **Agent quota runs out on Antigravity:** Google refreshes its baseline quota weekly, so plan big agent tasks early in the week. The number is not published, so keep a second tool installed for the days it locks you out.\n- **Never paste secrets or customer data into a free agent** without reading the vendor's data policy.\n\n## How to choose\n\n- **VS Code, no card, predictable:** GitHub Copilot Free.\n- **Free agent work:** Google Antigravity.\n- **Unlimited completions:** Devin Desktop Free.\n- **Maximum privacy or zero cost:** Cline with a local model.\n- **Workflow automation next:** see our [free workflow automation comparison](/posts/best-free-workflow-automation-tools-2027/).\n\n## Frequently asked questions\n\n### Does GitHub Copilot still have a free plan?\n\nYes. Copilot Free gives 2,000 completions a month, Copilot Chat, agent mode and an allowance of GitHub AI Credits for chat and agents, limited to auto model selection and no credit card required.\n\n### Is Gemini CLI free in 2027?\n\nNo. Free individual access to Gemini CLI and Gemini Code Assist ended on June 18, 2026. Google moved free coding to Antigravity, which has a free plan with an unpublished weekly agent quota.\n\n### Which free AI coding tool is best for unlimited autocomplete?\n\nDevin Desktop (formerly Windsurf) Free includes unlimited Tab completions and unlimited inline edits. Its agent usage is limited to a \"light\" unpublished quota.\n\n### Can I use Cline for free?\n\nThe Cline extension is free and open source for individual developers, and you can use local models through Ollama at no cost. Hosted Cline credits and ClinePass run only until January 15, 2027, and new Cline account sign-ups closed after the Replit acquisition in December 2026.\n\n### Is Google Gemini Code Assist free for individuals?\n\nNo. Free individual access to Gemini Code Assist and Gemini CLI stopped on June 18, 2026. Google points users to Antigravity, which has a free plan with an unpublished weekly agent quota.\n\n### Which free coding assistant is best for students?\n\nGitHub Copilot Student is the clearest option for verified students: unlimited code completions plus an AI Credit allowance. See our [free developer credits for students](/posts/free-developer-credits-for-students-2027/) guide for the rest of the student pack.\n\n### Does Cursor have a free plan?\n\nYes, but it is limited. Cursor Free gives \"limited\" agent and chat requests with no published number, using Cursor's own models (Grok and Composer); third-party models are not included. Pro is $20 a month.\n\n### Can I run an AI coding assistant completely offline?\n\nYes, with Cline and a local model through Ollama. The software is free, the model runs on your own hardware, and nothing is sent to a cloud provider. A small local model is fine for simple tasks but weaker on large refactors.\n\n*Free-plan details were checked against vendor pricing and documentation on December 25, 2026. Limits change often — confirm on the vendor's page before relying on a number.*",
+    "sources": [
+      {
+        "label": "GitHub — Copilot plans and pricing",
+        "url": "https://github.com/features/copilot/plans"
+      },
+      {
+        "label": "GitHub Docs — About billing for GitHub Copilot",
+        "url": "https://docs.github.com/en/copilot/concepts/billing"
+      },
+      {
+        "label": "Google — Antigravity pricing",
+        "url": "https://antigravity.google/pricing"
+      },
+      {
+        "label": "Google — Antigravity docs: plans",
+        "url": "https://antigravity.google/docs/plans"
+      },
+      {
+        "label": "Devin Desktop (Windsurf) — Pricing",
+        "url": "https://windsurf.com/pricing"
+      },
+      {
+        "label": "Cursor — Pricing",
+        "url": "https://cursor.com/pricing"
+      },
+      {
+        "label": "Cline — Pricing",
+        "url": "https://cline.bot/pricing"
+      }
+    ],
+    "related": [
+      "free-developer-credits-for-students-2027",
+      "best-free-workflow-automation-tools-2027",
+      "best-free-chrome-extensions-productivity-2027"
+    ]
+  },
+  {
+    "slug": "best-free-workflow-automation-tools-2027",
+    "title": "Best Free Workflow Automation Tools in 2027: n8n, Zapier, Make and More",
+    "category": "automation",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "order": 4,
+    "featured": false,
+    "author": "StackBrief Editorial Team",
+    "description": "Zapier Free (100 tasks, two-step Zaps), Make Free (1,000 credits, 2 scenarios), activepieces, n8n self-hosted and Zoho Flow compared by real free-plan limits.",
+    "excerpt": "Zapier gives 100 tasks but only two-step Zaps. Make gives 1,000 credits but two active scenarios. n8n is free only when you host it. Here is which free plan can carry a real workflow.",
+    "cover": "assets/images/cover-workflow-automation.jpg",
+    "cover_alt": "A laptop with sticky notes and a notebook on a desk",
+    "cover_credit": "Pixabay",
+    "tags": [
+      "workflow automation",
+      "n8n",
+      "Zapier",
+      "Make",
+      "Activepieces",
+      "no-code"
+    ],
+    "summary": [
+      "Zapier Free gives 100 tasks a month but limits Zaps to two steps (one trigger, one action) with 15-minute polling and no webhooks.",
+      "Make Free gives 1,000 credits a month, up to 2 active scenarios, a 15-minute minimum schedule interval and a 5-minute run cap.",
+      "activepieces offers 1,000 credits a month with unlimited flows and up to 5 users on its free cloud plan.",
+      "n8n has no free cloud plan; the free route is the self-hosted Community edition, where you pay for and maintain the server."
+    ],
+    "body": "Workflow automation tools all let you start for $0, but \"free\" covers very different things: a tiny monthly task allowance, a two-step limit, a slow polling interval, or software you have to host yourself.\n\nBelow are the free options of the main tools, taken from each vendor's own pricing or help pages checked on **December 25, 2026**. Prices are in US dollars unless noted.\n\n## Free workflow automation plans compared\n\n| Tool | Free option | Allowance | Other limits on free |\n| --- | --- | --- | --- |\n| Zapier | Free plan | 100 tasks a month | Two-step Zaps only (1 trigger + 1 action); 15-minute polling; no webhooks, filters or paths |\n| Make | Free plan | 1,000 credits a month | Up to 2 active scenarios; 15-minute minimum interval; 5-minute run cap; 5 MB files |\n| activepieces | Free cloud plan + Community edition | 1,000 credits a month | Up to 5 users; AI steps cost extra credits |\n| n8n | Self-hosted Community edition | No execution limit from n8n | You run and pay for the server; no SSO, projects or Git version control |\n| Zoho Flow | Free plan | 100 tasks a month | 5 flows; 15-minute polling |\n| IFTTT | Free | Unlimited Applets | Checks about every hour |\n| Integrately | Free | Single-step only | — |\n| Pabbly Connect | Free | 2 workflows, 2 steps each | — |\n\n## 1. Zapier Free — simplest, but only two steps\n\nZapier's free plan lists **100 tasks a month** and unlimited Zaps, Tables and Forms — but each Zap is limited to **two steps: one trigger and one action**. Multi-step Zaps, webhooks, filters and paths are paid features. Triggers poll about **every 15 minutes**, and a task is counted for each successful action, so 100 tasks is roughly 100 runs a month.\n\nThat is enough for a single \"new form response → add row to spreadsheet\" Zap, and not much more. Zapier's Professional plan is $19.99 a month billed yearly for 750 tasks. If pay-per-task billing is on, extra tasks are charged; if it is off, new runs are held until the next cycle.\n\n**Pick it if:** you want one simple trigger-to-action automation with no setup.\n\n## 2. Make Free — 1,000 credits, two active scenarios\n\nMake's Free plan gives **1,000 credits a month**, a visual builder, routers and filters and connections to thousands of apps. Most module actions use about one credit, so a three-module scenario uses about three credits per run.\n\nThe limits sit elsewhere: **up to 2 active scenarios**, a **15-minute minimum interval** between scheduled runs, runs of at most **5 minutes**, files up to **5 MB** and 1 MB of data storage. Unused credits expire at the end of the term. If you use Make's built-in AI tools on Free, its documentation notes a weekly cap of 200,000 input tokens. Core starts at $9 a month for 10,000 credits.\n\n**Pick it if:** you need a multi-step branch or filter and can live with two scenarios running at a time.\n\n## 3. activepieces — the most generous hosted free plan\n\n**activepieces** offers **1,000 credits a month, unlimited flows and up to 5 users** on its free cloud plan, with no card required. A run costs one credit however many steps the flow has; AI steps cost extra credits on top. It also has a self-hostable Community edition. Plus is $20 a month for heavier automation.\n\n**Pick it if:** you want multi-step flows with more than two running at once on a hosted plan.\n\n## 4. n8n — free only if you self-host\n\nn8n has **no ongoing free cloud plan**: its Cloud is paid after a 14-day trial (Starter is €20 a month billed annually for 2,500 executions, Pro €50 for 10,000). The free route is the **self-hosted Community edition**, which n8n says needs technical expertise to install and maintain, plus a server and database you pay for.\n\nSelf-hosting brings real work: SSL, two-factor authentication, restricting nodes and the public API, isolating code execution, backups and updates. The Community edition under the Sustainable Use License allows use \"only for your own internal business purposes or for non-commercial or personal use\" — read it before building workflows for clients. In exchange, an execution is one run of a whole workflow regardless of length, and there is no per-step credit meter.\n\n**Pick it if:** you have a server, want full control, or need complex multi-step logic without a task cap.\n\n## 5. Zoho Flow, IFTTT and the small ones\n\n- **Zoho Flow Free:** 100 tasks a month, 5 flows, 15-minute polling.\n- **IFTTT:** unlimited Applets but triggers check about once an hour — fine for home automation, slow for business.\n- **Integrately Free:** single-step automations only.\n- **Pabbly Connect Free:** 2 workflows with up to 2 steps each.\n- **Albato Free:** 2 steps per automation.\n\n## Build your first automation for $0: a worked example\n\nSuppose you want every new form response saved to a spreadsheet and a message posted to a chat channel. On Zapier Free this is two steps — the trigger (new form response) and one action (add row) — so the chat message cannot be added in the same Zap. On Make Free it is one scenario with three modules, which fits the two-scenario limit.\n\nA practical route:\n\n1. **Start with Make Free** if the workflow needs more than one action. Create a scenario with a form trigger, a spreadsheet module and a chat module. Each module action uses about one credit; a three-module run costs about three credits, so 1,000 credits is roughly 300 runs a month.\n2. **Watch the schedule interval.** Make checks at most every 15 minutes on Free. Instant webhooks are not subject to that, but the trigger type depends on the app.\n3. **Keep the scenario short.** The 5-minute run cap and the 5 MB file limit are enough for text rows, not for moving videos.\n4. **Test with one real submission** and open the spreadsheet to confirm the row before you turn the scenario on permanently.\n5. **If you need unlimited runs,** move the same idea to n8n self-hosted, where the execution limit is your server rather than a credit meter.\n\n## Security checklist before you connect accounts\n\n- **Give the automation the least access it needs.** Create a separate API token or app password for the automation instead of reusing your main login.\n- **Do not put secrets in plain text fields.** Use the tool's credential or environment secret feature.\n- **Check where the data goes.** A workflow that reads email and writes to a sheet sees both. Read the vendor's data policy before connecting personal inboxes.\n- **Turn on failure notifications.** A silent failure is worse than a loud one; most paid plans include email alerts, and n8n can post to Slack.\n- **Back up the workflow definition.** Export the JSON so you can rebuild it if the free plan changes.\n\n## How to choose\n\n- **One simple trigger → action:** Zapier Free.\n- **Multi-step with filters, up to 2 scenarios:** Make Free.\n- **Several multi-step flows hosted:** activepieces Free.\n- **Unlimited runs and full control:** n8n self-hosted (or a cheap VPS).\n- **Coding agent to build the scripts instead:** see our [free AI coding assistant comparison](/posts/best-free-ai-coding-assistants-vs-code-2027/).\n\n## Frequently asked questions\n\n### Is n8n really free?\n\nn8n's cloud plans are paid after a trial. The free option is the self-hosted Community edition — free to download, but you pay for and maintain the server. It is licensed under the Sustainable Use License for internal, non-commercial or personal use.\n\n### How many tasks does Zapier Free give?\n\n100 tasks a month, with two-step Zaps only (one trigger and one action), 15-minute polling and no webhooks or filters.\n\n### Which free automation tool gives the most credits?\n\nMake and activepieces both give 1,000 credits a month. activepieces adds unlimited flows and up to 5 users, while Make limits you to 2 active scenarios.\n\n### What happens when Make Free credits run out?\n\nScenarios stop when the credits are used up, and unused credits expire at the end of the term. You can upgrade to Core ($9 a month for 10,000 credits) or wait for the next cycle.\n\n### Can Zapier Free use webhooks?\n\nNo. Zapier lists Webhooks by Zapier as a paid-plan feature, and free Zaps are limited to two steps, so a webhook trigger cannot be combined with filters or paths on the free plan.\n\n### Is n8n or Make better for a beginner?\n\nMake has a hosted free plan with 1,000 credits and a visual builder, so it needs no server. n8n is more powerful and cheaper at scale, but you install and maintain it yourself — including SSL, backups and updates.\n\n### Does Zapier Free allow filters or paths?\n\nNo. Filters and Paths are paid features on Zapier, and free Zaps are limited to a trigger and one action. For branching logic on a free plan, Make's routers and filters are included.\n\n### Can I switch from Make Free to n8n later?\n\nYes. Export the logic as a written flow (trigger, modules, conditions) and rebuild it in n8n. There is no automatic converter, but the steps map one-to-one. Keep the same API tokens so you do not need to reconnect apps.\n\n*Free-plan details were checked against vendor pricing and help pages on December 21–25, 2026. Limits change often — confirm on the vendor's page before relying on a number.*",
+    "sources": [
+      {
+        "label": "Zapier — Pricing",
+        "url": "https://zapier.com/pricing"
+      },
+      {
+        "label": "Make — Pricing",
+        "url": "https://www.make.com/en/pricing"
+      },
+      {
+        "label": "n8n — Pricing",
+        "url": "https://n8n.io/pricing/"
+      },
+      {
+        "label": "n8n — Docs: Sustainable Use License",
+        "url": "https://docs.n8n.io/sustainable-use-license/"
+      },
+      {
+        "label": "activepieces — Pricing",
+        "url": "https://www.activepieces.com/pricing"
+      },
+      {
+        "label": "Zoho Flow — Pricing",
+        "url": "https://www.zoho.com/flow/pricing.html"
+      },
+      {
+        "label": "IFTTT — Plans",
+        "url": "https://ifttt.com/plans"
+      }
+    ],
+    "related": [
+      "best-free-ai-coding-assistants-vs-code-2027",
+      "best-free-chrome-extensions-productivity-2027",
+      "free-developer-credits-for-students-2027"
+    ]
+  },
+  {
+    "slug": "best-free-chrome-extensions-productivity-2027",
+    "title": "Best Free Chrome Extensions for Productivity in 2027",
+    "category": "automation",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "order": 3,
+    "featured": false,
+    "author": "StackBrief Editorial Team",
+    "description": "uBlock Origin Lite, Vimium, LeechBlock NG, OneTab, Dark Reader, Obsidian Web Clipper, Bitwarden, Zotero and more — the best free Chrome extensions by job, with what the free tier covers.",
+    "excerpt": "Twenty extensions for twenty jobs is too many. Here are the best free Chrome extensions by task — blocking, tabs, focus, saving and passwords — and which ones are fully free.",
+    "cover": "assets/images/cover-chrome-extensions.jpg",
+    "cover_alt": "A laptop keyboard with a browser open on the screen",
+    "cover_credit": "Pixabay",
+    "tags": [
+      "Chrome extensions",
+      "productivity",
+      "uBlock Origin",
+      "OneTab",
+      "Bitwarden",
+      "browser tools"
+    ],
+    "summary": [
+      "uBlock Origin Lite, Vimium, LeechBlock NG, Tab Wrangler, Video Speed Controller and Obsidian Web Clipper are fully free and open source.",
+      "OneTab, Bitwarden, Raindrop, Todoist, Boomerang and Zotero have free plans with paid extras; OneTab added a paid sync add-on in September 2026.",
+      "Every extension adds a process, permissions and memory pressure — pick the two or three whose jobs you feel weekly.",
+      "Check the publisher on the Chrome Web Store listing before installing; popular names attract copycat listings."
+    ],
+    "body": "A browser extension can save minutes a day or quietly slow every tab you open. The best free Chrome extensions are not the longest list — they are the few that solve a job you hit every week: too many tabs, distracted browsing, pages you want to read later, passwords, or video that runs too slowly.\n\nHere are the picks by job, checked against the Chrome Web Store and vendor pages in **October–December 2026**. The free tiers are as the vendors describe them.\n\n## Best free Chrome extensions at a glance\n\n| Extension | Job | Price | Users | Rating |\n| --- | --- | --- | --- | --- |\n| uBlock Origin Lite | Blocking ads and trackers | Free | 21M | 4.5 |\n| Vimium | Clicking links by keyboard | Free | 500K | 4.8 |\n| LeechBlock NG | Blocking distractions | Free | 100K | 4.9 |\n| Dark Reader | Dark mode everywhere | Free, optional payment | 7M | 4.7 |\n| OneTab | Parking tabs | Free, paid sync add-on | 2M | 4.4 |\n| Tab Wrangler | Closing idle tabs | Free | 50K | 4.4 |\n| Obsidian Web Clipper | Clipping to notes | Free | 1M | 4.8 |\n| Zotero Connector | Research citations | Free, paid storage | 8M | 4.0 |\n| Bitwarden | Passwords | Free, paid plans | 7M | 4.3 |\n| Video Speed Controller | Video speed | Free | 3M | 4.5 |\n| GoFullPage | Full-page screenshots | Free, paid plans | 11M | 4.9 |\n| Todoist | Tasks | Free, paid plans | 500K | 4.7 |\n\n## 1. Block the noise: uBlock Origin Lite\n\nNot seeing ads is the biggest time saver a browser offers. **uBlock Origin Lite** is Raymond Hill's rebuild of uBlock Origin for Chrome's newer extension platform, after Chrome retired the one the original ran on. It is free, open source and works the moment you install it. The catch is that filtering is a little less surgical than the original, which lives on in Firefox.\n\n**Pair it with LeechBlock NG** for focus hours: a free, open-source blocker that can shut a site out entirely, only during work hours, or once a daily time budget runs out. You are its admin, so it adds friction rather than walls — which is usually enough. **Dark Reader** (free with an optional payment) builds a dark theme for any site that lacks one; rewriting page styles occasionally mangles a chart, so use the per-site toggle.\n\n## 2. Tame the tab strip: OneTab and Tab Wrangler\n\n**OneTab** folds every open tab into a single list with one click and brings them back the same way. The core is free. Since **September 2026** a paid Backup and Sync add-on fixes its oldest weakness: a list that only lived on one machine. It is a holding pen, not a session manager.\n\n**Tab Wrangler** (free, open source) closes tabs you have not touched in a while and keeps a list so you can restore them. Set the timer and lock the tabs that should never close. If you would rather keep idle tabs open but light, Chrome's Memory Saver is built in.\n\n## 3. Keyboard and reading\n\n**Vimium** puts Vim-style keys into Chrome: press `f` and every link gets a letter, type it and you have clicked. Free and open source, but give it a week — the learning curve is real. **Video Speed Controller** (free, open source, published by igrigorik — there are copycat listings) adds keyboard shortcuts to speed up, slow down and rewind any HTML5 video, from lectures to tutorials. **Read Aloud** reads the current article aloud in 40+ languages; standard voices are free, and the extension is open source.\n\n## 4. Save and research\n\n**Obsidian Web Clipper** saves pages and highlights into an Obsidian vault in a format that stays readable offline. Free and open source, but you need the Obsidian app. **Raindrop.io** is a bookmark manager: unlimited bookmarks on the free plan, with full-text search, archived copies and backups in Pro. **Zotero Connector** saves a reference with its details ready to cite; free with 300 MB of free storage, and citation insertion needs the Zotero desktop app.\n\n## 5. Work, tasks and passwords\n\n**Bitwarden** is the free password manager pick: open source, syncs everywhere, and the free plan covers unlimited passwords on unlimited devices. Paid plans went up in January 2026. **Todoist**'s extension turns the page you are on into a task with a due date; the free plan is enough for most people. **Boomerang** schedules Gmail messages and tracks replies (free plan with paid tiers). **Loom** records screen and camera, but its free Starter plan caps how many videos you keep and how long they run. **GoFullPage** captures full-page screenshots; free with paid extras.\n\n## A calmer browser in 15 minutes\n\n1. **Install uBlock Origin Lite** and reload one heavy news site. If pages load without pop-ups, keep it.\n2. **Install OneTab** and click it once at the end of a work session. Name the list (\"Research 14 Jan\") so you can find it later.\n3. **Add LeechBlock NG** for the two sites that eat your time, with a work-hours block list.\n4. **Install Bitwarden** and import your saved passwords from Chrome (Settings → Autofill → Password Manager → Import).\n5. **Pick one saving tool** — Obsidian Web Clipper if you use Obsidian, Raindrop.io if you do not — and leave the rest.\n6. **Check chrome://extensions** after a week. Any extension you did not use, remove.\n\n## What to avoid\n\n- **Extensions that ask to \"read and change all your data on all websites\"** when their job does not need it — a tab manager needs tab access, not your passwords.\n- **AI summarisers that send every page you visit to a server.** Read the privacy section on the store listing first.\n- **Extensions that have not been updated in over a year.** Chrome's extension platform has changed significantly, and abandoned add-ons break or become security risks.\n- **Two extensions doing the same job** (two blockers, two tab managers). They fight each other and waste memory.\n- **Paid \"lifetime\" deals from unknown publishers.** Stick to open-source projects with an identifiable maintainer.\n\n## How we chose these extensions\n\nEvery pick had to pass four filters checked on the Chrome Web Store in October 2026: the listing was updated in the last 12 months, it is rated 4.0 or higher, the publisher is identifiable with no sign of a sale to an unknown buyer, and prices come from the vendor's own site rather than the listing. A few well-known names lost their slot for failing these: ColorZilla has not been updated since May 2024 and Notion's own clipper sits at 3.3 stars.\n\n## Before you install all of them\n\nDon't. Every extension adds a process, permissions and memory pressure. Pick **two or three** whose jobs you feel weekly, live with them for a month, then come back. And check the publisher on the store listing: popular categories attract impostors, especially for AI and video-speed names.\n\nIf you would rather automate a repeated browser task than click it faster, see our [free workflow automation comparison](/posts/best-free-workflow-automation-tools-2027/). For coding, our [free AI coding assistant comparison](/posts/best-free-ai-coding-assistants-vs-code-2027/) covers VS Code and Cursor.\n\n## Frequently asked questions\n\n### Which Chrome extensions are completely free?\n\nuBlock Origin Lite, Vimium, LeechBlock NG, Tab Wrangler, Video Speed Controller and Obsidian Web Clipper are free and open source. Dark Reader is free on Chrome with an optional payment.\n\n### Is OneTab still free?\n\nYes. The core tab-parking feature is free; since September 2026 the new Backup and Sync add-on is paid.\n\n### What is the best free password manager extension?\n\nBitwarden's free plan covers unlimited passwords on unlimited devices and is open source. Paid plans add extras and went up in January 2026.\n\n### Why is my browser slow after installing extensions?\n\nEach extension adds a background process and memory use. Remove the ones you do not use weekly and check permissions on the store listing.\n\n### Is Dark Reader really free?\n\nYes on Chrome. Its terms ask individuals for an optional one-time payment and organizations for a yearly license. It can occasionally mangle charts, so use the per-site toggle.\n\n### What is the best free bookmark manager extension?\n\nRaindrop.io: unlimited bookmarks on the free plan, with full-text search, archived copies and backups in Pro. Zotero Connector is better for research citations.\n\n### Are Chrome extensions safe to install?\n\nPopular categories attract copycat listings, especially for AI and video-speed tools. Check the publisher name, the user count and the permissions before installing. Video Speed Controller, for example, should be the listing published by igrigorik.\n\n### What is the best free tab manager?\n\nOneTab (park all tabs into a list) or Tab Wrangler (auto-close idle tabs). Chrome's built-in Memory Saver can also keep idle tabs light without an extension.\n\n### Is uBlock Origin Lite as good as uBlock Origin?\n\nIt is close but less surgical. Chrome retired the platform the original uBlock Origin ran on; the Lite version is rebuilt for the newer extension platform and is free and open source. The full original lives on in Firefox.\n\n### Does Obsidian Web Clipper work without Obsidian?\n\nNo. It saves pages and highlights into an Obsidian vault, so you need the Obsidian app. If your notes live in Notion, use Notion's own clipper instead.\n\n*Extension details, user counts and ratings were checked against the Chrome Web Store and vendor pages in October–December 2026. Store numbers change — confirm on the listing before relying on a figure.*",
+    "sources": [
+      {
+        "label": "Chrome Web Store — uBlock Origin Lite",
+        "url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh"
+      },
+      {
+        "label": "Chrome Web Store — OneTab",
+        "url": "https://chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall"
+      },
+      {
+        "label": "Chrome Web Store — Vimium",
+        "url": "https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb"
+      },
+      {
+        "label": "LeechBlock NG — Home",
+        "url": "https://www.proginosko.com/leechblock/"
+      },
+      {
+        "label": "Bitwarden — Pricing",
+        "url": "https://bitwarden.com/pricing/"
+      },
+      {
+        "label": "Obsidian — Web Clipper",
+        "url": "https://obsidian.md/clipper"
+      },
+      {
+        "label": "Raindrop.io — Pricing",
+        "url": "https://raindrop.io/pro"
+      },
+      {
+        "label": "Zotero — Storage",
+        "url": "https://www.zotero.org/storage"
+      }
+    ],
+    "related": [
+      "best-free-workflow-automation-tools-2027",
+      "best-free-ai-coding-assistants-vs-code-2027",
+      "best-free-ai-pdf-tools-2027"
+    ]
+  },
+  {
+    "slug": "free-developer-credits-for-students-2027",
+    "title": "Free Developer Credits for Students in 2027: GitHub Student Pack and More",
+    "category": "automation",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "order": 2,
+    "featured": false,
+    "author": "StackBrief Editorial Team",
+    "description": "What the GitHub Student Developer Pack includes in 2027: Azure $100 credit, Heroku $13/month, JetBrains, 1Password for 2 years, free .me domain, Copilot Student, Notion Education and more.",
+    "excerpt": "The GitHub Student Developer Pack lists around 83 offers. Here are the ones with real value, the terms the vendor states, and what left the pack in 2026.",
+    "cover": "assets/images/cover-student-developer-credits.jpg",
+    "cover_alt": "A student working on a laptop at a desk",
+    "cover_credit": "Pixabay",
+    "tags": [
+      "GitHub Student Pack",
+      "student credits",
+      "Azure",
+      "JetBrains",
+      "Copilot Student",
+      "free tools"
+    ],
+    "summary": [
+      "The GitHub Student Developer Pack lists about 83 offers as of November 2026 and is open to verified students aged 13 and older.",
+      "High-value offers include Azure's $100 credit, Heroku's $13/month for 24 months, JetBrains IDEs renewed annually, 1Password for 2 years and a free .me domain for 1 year.",
+      "GitHub Copilot Student includes unlimited code completions and an AI Credit allowance with auto model selection only.",
+      "DigitalOcean left the pack on July 31, 2026, and Codédex changed to a 1-month benefit on November 1, 2026."
+    ],
+    "body": "The **GitHub Student Developer Pack** is the largest bundle of free developer tools for students: about **83 offers** counting GitHub's own, as listed on the pack page in November 2026. It is open to students aged **13 or older** who verify their student status through GitHub Education.\n\nThe pack changes every month. Below are the offers that carry real value, with the terms quoted from the pack page as of **November 2026 – December 2026**, plus what left the pack this year.\n\n## The offers worth claiming first\n\n| Partner | What you get | Term | Stated value |\n| --- | --- | --- | --- |\n| Microsoft Azure | $100 Azure credit plus 25+ free services (ages 18+), no credit card | Until credit is used | $100 |\n| JetBrains | Free subscription to JetBrains IDEs (IntelliJ IDEA, PyCharm and more) | Renewed annually while a student | Not stated |\n| Heroku | $13/month platform credit | 24 months | $312 total |\n| Namecheap | .me domain + SSL certificate | 1 year | Not stated |\n| Name.com / .TECH | Free domain from 25+ extensions / free .tech domain | 1 year | Not stated |\n| MongoDB | $50 Atlas credits + free MongoDB University certification (valued at $150) | One-time | $200 |\n| 1Password | Free for 2 years, including developer tools | 2 years | Not stated |\n| New Relic | Free New Relic while you are a student | While a student | $300/month |\n| Datadog | Pro account including 10 servers | 2 years | Not stated |\n| Sentry | Student plan: 50K errors, 100K transactions, 1 GB attachments | 1 year, renewable | Not stated |\n| GitHub Copilot Student | Unlimited code completions + AI Credit allowance, limited chat/agent, auto model selection | While verified | Not stated |\n| Notion | Education plan + AI, plus Notion template collection | — | Not stated |\n\n## Cloud, hosting and backend\n\n- **Microsoft Azure:** $100 credit plus 25+ services for students aged 18+, no credit card. A separate offer for ages 13–17 covers App Services, Functions, MySQL in-app, notification hubs, Application Insights and Azure DevOps.\n- **Heroku:** $13 a month in platform credit for 24 months.\n- **MongoDB:** $50 in Atlas credits plus a free MongoDB University certification (valued at $150).\n- **Camber:** a Student plan for data and scientific coding with 40 compute hours, 50 GB storage and 50 agent messages a month.\n- **Appwrite:** Education plan for 6 months (down from \"as long as you are a student\").\n- **LocalStack:** AWS emulator license. **Zyte:** 1 free Scrapy Cloud unit. **Blockchair:** 100,000 API requests.\n\n## IDs, editors and Git\n\n- **JetBrains:** free all-products subscription, renewed annually while you are a student.\n- **GitKraken and GitLens:** Student plan free for 6 months, then up to 80% off Pro.\n- **Tower:** 6 months of Tower Pro free, then 70% off while enrolled (changed November 17, 2026).\n- **Termius:** free access to all Pro and Team features while you are a student.\n- **Polypane, SQLGate, PopSQL, Bootstrap Studio, Xojo:** free student licenses of varying terms.\n\n## Monitoring, testing and code quality\n\n**New Relic** (free while a student, $300 a month value), **Datadog** (Pro for 2 years), **Sentry** (1 year, renewable), **BrowserStack** (1 year), **LambdaTest** (Live plan, 1 year), **Codecov**, **DeepScan** (6 months) and **SimpleAnalytics** (1 year, 100k page views a month).\n\n## Auth, payments and APIs\n\n**Clerk** (Pro while a student), **Stripe** ($25 in credits), **Doppler** (Team plan), **Requestly** (Professional for 1 year, $270 value), **ConfigCat** (1,000 feature flags), **DevCycle** (Starter, 1 year), **POEditor** (Plus, 1 year).\n\n## AI and learning\n\n- **GitHub Copilot Student:** unlimited code completions and an allowance of GitHub AI Credits, with limited chat and agent usage and auto model selection only.\n- **Frontend Masters** (6 months), **DataCamp** (3 months), **Educative** (6 months + 30% off), **Boot.dev** (3 months), **Scrimba** (1 month), **Codédex** (1 month of Codédex Club since November 1, 2026), **GoRails** (12 months).\n\n## What changed or left the pack in 2026\n\n- **DigitalOcean** left the pack on July 31, 2026; its $200 credit offer is no longer available.\n- **1Password** expanded its offer from 1 year to **2 years** on October 2, 2026.\n- **Appwrite** moved to a 6-month Education plan.\n- **Tower** changed to 6 months free then 70% off on November 17, 2026.\n- **Codédex** changed from 6 months to 1 month on November 1, 2026.\n\nThe full, current list is always on the [GitHub Student Developer Pack page](https://education.github.com/pack). Verification is done through GitHub Education; once verified, offers are claimed individually on each partner's site.\n\n## How to get it\n\n1. Create or use a GitHub account and go to the [GitHub Education](https://education.github.com/pack) page.\n2. Verify your student status (school email, student ID, or a document that shows your name and school).\n3. Claim the offers you will actually use — each partner has its own sign-up step and terms.\n\n## How verification works\n\nGitHub Education verifies that you are currently a student before it unlocks the offers. You will usually need one of: a school-issued email address, a student ID card, or a document that shows your name, your school and the current date. The pack is open to students aged 13 or older. Once verified, you claim each partner offer individually — some partners re-check your student status every year (JetBrains does), while others grant a fixed term (1Password for 2 years, Azure credit until it is used).\n\nIf your school email is not recognised, try a document upload; the verification is reviewed by GitHub rather than automatic in every case. You can check the status from the GitHub Education dashboard.\n\n## Five mistakes students make with the pack\n\n1. **Claiming everything at once.** Many offers expire after a fixed term (domains 1 year, Heroku 24 months). Claim them when you have a project.\n2. **Building on a credit that will run out.** Azure's $100 credit is one-time. Keep your code portable — containers, environment variables, no vendor-only database calls.\n3. **Forgetting the renewal.** JetBrains renews annually but you must re-verify; Sentry needs renewing after a year.\n4. **Sharing a student account.** The pack is tied to your verified GitHub account; sharing it risks losing verification.\n5. **Ignoring the licence.** Free software for students can still have limits on commercial resale. Check the licence of any tool you put into a paid product.\n\n## A three-project plan for using the credits\n\n- **Project 1 — a portfolio site (week 1).** Claim the Namecheap .me domain or a free .dev/.app domain, host it on GitHub Pages (free with GitHub Pro), add SimpleAnalytics for page views, and keep the code in a GitHub repository. Cost: $0.\n- **Project 2 — a small backend (week 2–3).** Use the $100 Azure credit or Heroku's $13 a month for 24 months to run an API. Add MongoDB Atlas's $50 credits for the database. Keep a local copy with LocalStack or SQLite so you are not locked in when the credit ends.\n- **Project 3 — a data or AI experiment (week 4).** Use Camber's 40 compute hours a month for data work, and GitHub Copilot Student with unlimited code completions for the coding. Send errors to Sentry (1 year, renewable) before you launch anything public.\n\nSet calendar reminders for the end dates — Azure credit, the free domain and the 2-year 1Password plan all expire without a warning from the partner.\n\nIf you are also looking for free AI coding tools beyond Copilot Student, our [free AI coding assistant comparison](/posts/best-free-ai-coding-assistants-vs-code-2027/) covers the 2027 landscape.\n\n## Frequently asked questions\n\n### Is the GitHub Student Developer Pack free?\n\nYes. Verified students aged 13 or older can claim the offers at no cost. Each partner sets its own terms, and some offers are renewals while others are one-time grants.\n\n### How long does GitHub Copilot Student last?\n\nIt is available to verified students and includes unlimited code completions plus an allowance of GitHub AI Credits, with limited chat and agent usage through auto model selection only.\n\n### What happened to the DigitalOcean student credit?\n\nDigitalOcean left the GitHub Student Developer Pack on July 31, 2026, and its $200 credit offer ended. Students who already redeemed it could use credits until August 1, 2026.\n\n### Which offers are renewed each year?\n\nJetBrains IDEs are renewed annually while you are a student. Sentry is a 1-year plan that can be renewed. Others, such as Azure's $100 credit and the free domain, are one-time or fixed-term offers.\n\n### Do I need a credit card for the student pack?\n\nNot for the pack itself. Heroku and Azure state that no credit card is required for the student offers. Some partner services may ask for a card for identity checks, so read each offer's terms before claiming it.\n\n### Is the GitHub Student Pack only for university students?\n\nThe pack says it is available to students aged 13 or older who can verify their student status. That includes secondary-school students in many countries, not only university students. Verification is done through GitHub Education.\n\n### What happens when I graduate?\n\nOffers that last \"while you are a student\" end when verification lapses. Fixed-term offers (Heroku 24 months, 1Password 2 years, domains 1 year) run for the stated term. GitHub Pro reverts to the free plan.\n\n### Is Notion free for students?\n\nYes. The pack lists the Notion Education plan with AI plus a Notion template collection for verified students.\n\n*Offer terms were taken from the GitHub Student Developer Pack page and its partner changelog, checked in November–December 2026. Offers change often — confirm on each partner's page before relying on a term.*",
+    "sources": [
+      {
+        "label": "GitHub — Student Developer Pack",
+        "url": "https://education.github.com/pack"
+      },
+      {
+        "label": "GitHub — Student Developer Pack partners FAQ",
+        "url": "https://github.com/github-education-resources/Student-Developer-Pack-Current-Partners-FAQ"
+      },
+      {
+        "label": "GitHub — Copilot Student",
+        "url": "https://github.com/features/copilot/plans"
+      },
+      {
+        "label": "Microsoft Azure for Students",
+        "url": "https://azure.microsoft.com/en-us/free/students/"
+      },
+      {
+        "label": "JetBrains — Free educational licenses",
+        "url": "https://www.jetbrains.com/community/education/"
+      },
+      {
+        "label": "1Password — Students",
+        "url": "https://1password.com/students"
+      },
+      {
+        "label": "Heroku — Students",
+        "url": "https://www.heroku.com/students"
+      }
+    ],
+    "related": [
+      "best-free-ai-coding-assistants-vs-code-2027",
+      "best-free-workflow-automation-tools-2027",
+      "best-free-ai-pdf-tools-2027"
+    ]
+  },
+  {
+    "slug": "best-free-ai-pdf-tools-2027",
+    "title": "Best Free AI PDF Tools in 2027: Chat, Summarize and Read Documents",
+    "category": "automation",
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "order": 1,
+    "featured": false,
+    "author": "StackBrief Editorial Team",
+    "description": "NotebookLM, ChatPDF, PDF.ai, Humata, AskYourPDF, ChatDOC and SciSpace compared: free page limits, file size caps, citations and privacy for AI PDF reading.",
+    "excerpt": "AI PDF tools differ by how many documents you can read free and whether answers link to the page. NotebookLM free holds 50 sources per notebook; ChatPDF gives 2 PDFs a day.",
+    "cover": "assets/images/cover-ai-pdf-tools.jpg",
+    "cover_alt": "A stack of printed documents on a desk beside a laptop",
+    "cover_credit": "Pixabay",
+    "tags": [
+      "AI PDF",
+      "NotebookLM",
+      "ChatPDF",
+      "PDF.ai",
+      "research tools",
+      "documents"
+    ],
+    "summary": [
+      "Google NotebookLM (Gemini Notebook) is free with a Google account and holds 100 notebooks with 50 sources each, up to 500,000 words per source, with cited answers.",
+      "ChatPDF gives 2 documents a day and needs no account to start; PDF.ai's Hobby plan allows 1 PDF and 100 questions a month.",
+      "Humata gives 60 pages a month, AskYourPDF 1 document and 50 questions a day, and ChatDOC 2 files a day up to 20 pages each.",
+      "ChatGPT Free allows 3 uploads a day, and Claude Free gives limited use every 5 hours — both can read PDFs without a separate tool."
+    ],
+    "body": "AI PDF tools answer questions about a document you upload, usually with a citation that jumps to the passage. They are useful for contracts, papers, manuals and reports — as long as you check the answer against the source page, because every one of them can misread a table or miss a clause.\n\nBelow are the free plans of the main tools, checked against vendor pricing and help pages on **December 25, 2026**. Prices are in US dollars.\n\n## Free AI PDF tools compared\n\n| Tool | Free limit | File size named | Best for |\n| --- | --- | --- | --- |\n| NotebookLM (Gemini Notebook) | 100 notebooks, 50 sources each; 500,000 words per source | 200 MB upload | Research across many documents |\n| ChatPDF | 2 documents a day | 32 MB in API docs | One quick question, one document |\n| PDF.ai (Hobby) | 1 PDF, 100 questions a month | 10 MB | Reading in the browser |\n| Humata | 60 pages a month | Not stated | Long technical papers |\n| AskYourPDF | 1 document a day, 50 questions a day | Up to 100 pages | Fast lookups |\n| ChatDOC | 2 files a day, up to 20 pages each | — | Tables and figures |\n| SciSpace | 100 credits a month, Lite model | Not stated | Academic papers |\n| ChatGPT Free | 3 uploads a day | 512 MB documents | Occasional PDF questions |\n| Claude Free | Limited use every 5 hours and every week | Not stated | Long-document chat |\n\n## 1. NotebookLM (Gemini Notebook) — the best free option for many PDFs\n\nGoogle's **NotebookLM**, now also called Gemini Notebook, is free with a Google account. A free user gets **100 notebooks with 50 sources each**, each source up to **500,000 words or 200 MB**, with no page limit. Answers carry inline citations to the source passage, so checking a claim takes seconds.\n\nAdd PDFs, Google Docs, slides, web pages, YouTube videos or pasted text into one notebook and ask questions across all of them — no single-file tool here can do that. It also makes **Audio Overviews** in 80+ languages (podcast-style summaries), mind maps, reports, flashcards and slide decks. Usage is compute-based and refreshes every five hours up to a weekly cap; Google says your sources are not used to train the model unless you send feedback. Copy-protected PDFs cannot be imported. AI Plus raises the limits to 200 notebooks and 100 sources, and AI Pro to 500 and 300.\n\n**Best for:** students and researchers reading a stack of papers, or anyone doing due diligence on a folder of documents.\n\n## 2. ChatPDF — fastest for a single document\n\nChatPDF does one thing well: you drop in a file and ask questions seconds later. Answers carry clickable citations that scroll the document to the passage. It also accepts Word, PowerPoint, Markdown and TXT, and answers in the language you ask in. The free plan lets you **analyse 2 documents a day** (up to 120 pages and 10 MB per file on the web plan; the API docs list 2,000 pages or 32 MB, which may differ). No account is needed to start, though a free account adds saved history and multi-document folders. There is no PDF editing and no OCR for scanned PDFs.\n\n**Best for:** a quick question about one contract, report or paper.\n\n## 3. PDF.ai, Humata and AskYourPDF — small monthly meters\n\n- **PDF.ai Hobby:** 1 PDF upload, **100 questions a month**, a basic model, 10 MB file size and OCR for 2 pages per file.\n- **Humata:** **60 pages a month** for one user — enough for one medium technical paper, not a literature review.\n- **AskYourPDF:** **1 document a day** up to 100 pages and **50 questions a day**; OCR and extras are paid.\n- **ChatDOC:** **2 files a day** up to 20 pages each, with tap-to-source citations; strongest where the answer sits in a table or grid; OCR is in Pro.\n- **SciSpace:** **100 monthly credits** on the free Basic plan with the Lite model, aimed at academic papers.\n- **UPDF AI:** a 7-day trial with up to 5 PDFs, 100 pages per PDF, 10 MB per file and 100 questions in total.\n\n## 4. You may already have this: ChatGPT and Claude\n\n**ChatGPT Free** allows **3 uploads a day** (documents up to 512 MB), and **Claude Free** gives limited use every five hours and every week with a large context window — both can read a PDF without a separate tool. If you already pay for a plan, see our [ChatGPT Plus vs Claude Pro vs Google AI Pro comparison](/posts/chatgpt-plus-vs-claude-pro-vs-google-ai-pro-2027/) before adding another subscription; and if your PDFs are scanned images, a [free AI transcription tool](/posts/best-free-ai-transcription-tools-2027/) is not the answer — look for a tool with OCR.\n\n## When a dedicated AI PDF tool is not the right choice\n\n- **You only read one PDF a week.** ChatGPT Free (3 uploads a day) or Claude Free is enough; you do not need another account.\n- **You need to edit or sign the PDF.** ChatPDF and NotebookLM read only. Use a PDF editor or your organisation's e-signature tool.\n- **The PDF is a scan without a text layer.** Check for OCR support first; many free tiers exclude it.\n- **The document is confidential.** Prefer tools that state your files are not used for training, or keep it local.\n- **You need a legally binding answer.** These tools are reading aids, not legal advice.\n\n## Worked example: reading a 60-page contract for free\n\nSuppose you have a 60-page contract and two days to understand it. On NotebookLM Free you create one notebook, upload the PDF (under 200 MB, well within the limit) and ask: \"List every clause with a dollar amount and the page it appears on.\" Answers cite the passage, so you can click through and check each figure. The 50-source limit is not reached — you are using one.\n\nIf you just need one question answered — \"what is the notice period for termination?\" — ChatPDF is faster: upload, wait a few seconds, read the answer with a citation. Free covers 2 documents a day, which is enough for the contract and its amendment.\n\nIf the PDF is a scan without a text layer, neither tool may work well. ChatDOC's OCR is in Pro; check whether your free tool states OCR support before uploading.\n\n## How to check an AI answer\n\n1. **Open the citation.** Every good tool links to the page it used. Read that paragraph, not just the answer.\n2. **Check numbers twice.** Tables and figures are where models misread most often.\n3. **Ask for the exact quote** instead of a summary when the wording matters.\n4. **Try a second document.** If a contract has an amendment, upload it into the same notebook and ask which clause changed.\n5. **Do not treat the answer as legal advice** for a contract you will sign.\n\n## How to choose\n\n- **Many documents in one project:** NotebookLM.\n- **One PDF, one question:** ChatPDF.\n- **Tables and financial reports:** ChatDOC.\n- **Academic papers:** SciSpace or NotebookLM.\n- **Occasional, already paying for ChatGPT or Claude:** use uploads there.\n\n## Frequently asked questions\n\n### Which free AI PDF tool is best?\n\nNotebookLM for reading across many documents (50 sources per notebook, cited answers). ChatPDF for a single file (2 documents a day). ChatDOC for tables (2 files a day, 20 pages each).\n\n### Is there a free Chat with PDF tool with no account?\n\nRiverside and ChatPDF let you start without an account; ChatPDF's free plan covers 2 documents a day. A free account adds saved history.\n\n### Can ChatGPT read PDFs for free?\n\nYes. ChatGPT Free allows 3 uploads a day, with documents up to 512 MB. Claude Free also accepts files but limits use every 5 hours and every week.\n\n### Do these tools keep my documents?\n\nEach vendor has its own retention and training policy. NotebookLM says your sources are not used for training unless you send feedback. For confidential documents, check the vendor's privacy page before uploading.\n\n### Can I use NotebookLM on my phone for free?\n\nYes. NotebookLM needs only a Google account, and the free tier holds 100 notebooks with 50 sources each. Usage is compute-based, so very heavy days can hit a limit that refreshes after a few hours.\n\n### What is the difference between NotebookLM and ChatPDF?\n\nNotebookLM reads across many sources in one notebook and cites passages; ChatPDF chats with one document at a time and is faster for a single quick question.\n\n### Can ChatPDF read scanned PDFs?\n\nChatPDF does not mention OCR for scanned PDFs on its product pages. If your file is a scan, test it with one document before relying on the result, or use a tool that explicitly offers OCR.\n\n### How many PDFs can I upload to NotebookLM for free?\n\nUp to 50 sources per notebook and 100 notebooks, with each source up to 500,000 words or 200 MB. You can mix PDFs, Google Docs, slides, web pages and YouTube videos in one notebook.\n\n*Free-plan details were checked against vendor pricing and help pages on December 25, 2026. Limits change often — confirm on the vendor's page before relying on a number.*",
+    "sources": [
+      {
+        "label": "Google — NotebookLM help (usage limits by plan)",
+        "url": "https://support.google.com/notebooklm/answer/16213268"
+      },
+      {
+        "label": "Google — NotebookLM",
+        "url": "https://notebooklm.google/"
+      },
+      {
+        "label": "ChatPDF — Home",
+        "url": "https://www.chatpdf.com/"
+      },
+      {
+        "label": "PDF.ai — Pricing",
+        "url": "https://pdf.ai/pricing"
+      },
+      {
+        "label": "Humata — Pricing",
+        "url": "https://www.humata.ai/pricing"
+      },
+      {
+        "label": "AskYourPDF — Pricing",
+        "url": "https://askyourpdf.com/pricing"
+      },
+      {
+        "label": "ChatDOC — Pricing",
+        "url": "https://chatdoc.com/pricing"
+      },
+      {
+        "label": "SciSpace — Pricing",
+        "url": "https://typeset.io/pricing"
+      }
+    ],
+    "related": [
+      "best-free-ai-transcription-tools-2027",
+      "best-free-chrome-extensions-productivity-2027",
+      "chatgpt-plus-vs-claude-pro-vs-google-ai-pro-2027"
+    ]
+  }
+]
