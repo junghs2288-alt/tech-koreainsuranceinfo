@@ -327,6 +327,28 @@
     var barsEl = byId('ai-bars');
     var rowsEl = byId('ai-rows');
 
+    /* GA4 — calculator use event (once per page view) and reset event. Must never break the calculator. */
+    var useTracked = false;
+    var lastResetAt = 0;
+    function trackCalc(eventName) {
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', eventName, { calculator_name: 'ai-api-cost', site_sub: 'tech' });
+        }
+      } catch (e) { /* analytics must never break the calculator */ }
+    }
+    function trackUse() {
+      if (useTracked) return;
+      useTracked = true;
+      trackCalc('calculator_use');
+    }
+    function trackReset() {
+      var now = Date.now();
+      if (now - lastResetAt < 1000) return;
+      lastResetAt = now;
+      trackCalc('calculator_reset');
+    }
+
     function markInvalid(el, bad) {
       if (!el) return;
       if (bad) el.setAttribute('aria-invalid', 'true');
@@ -399,10 +421,10 @@
     if (form) {
       form.addEventListener('submit', function (ev) {
         ev.preventDefault();
-        update();
+        if (update()) trackUse();
       });
-      form.addEventListener('input', update);
-      form.addEventListener('change', update);
+      form.addEventListener('input', function () { if (update()) trackUse(); });
+      form.addEventListener('change', function () { if (update()) trackUse(); });
     }
 
     if (resetBtn) {
@@ -411,6 +433,7 @@
         if (outputEl) outputEl.value = formatInt(DEFAULTS.outputTokens);
         if (reqEl) reqEl.value = formatInt(DEFAULTS.requestsPerDay);
         update();
+        trackReset();
       });
     }
 
@@ -421,7 +444,7 @@
         if (inputEl) inputEl.value = formatInt(btn.getAttribute('data-input'));
         if (outputEl) outputEl.value = formatInt(btn.getAttribute('data-output'));
         if (reqEl) reqEl.value = formatInt(btn.getAttribute('data-req'));
-        update();
+        if (update()) trackUse();
       });
     }
 
