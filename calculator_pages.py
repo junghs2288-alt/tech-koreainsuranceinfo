@@ -830,7 +830,7 @@ def _sub_cost_main(site: dict, in_article_ad_html: str) -> str:
   </div>
 </section>
 
-<script src="/assets/calculators/ai-subscription-cost.js" defer></script>'''
+<script src="/assets/calculators/ai-subscription-cost.js?v=20270101" defer></script>'''
 
 
 def calculator_pages(site: dict, base: str, head_block, page_shell, in_article_ad, esc):
