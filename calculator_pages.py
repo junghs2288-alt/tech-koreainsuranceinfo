@@ -16,7 +16,7 @@ December 28, 2026. USD per 1M tokens, standard pay-as-you-go list prices.
 
 from __future__ import annotations
 
-CALC_LASTMOD = "2026-12-28"
+CALC_LASTMOD = "2027-01-01"
 VERIFIED = "December 28, 2026"
 
 DISCLAIMER = ("※ Pricing changes frequently. Estimate for planning only — verify latest rates "
@@ -313,6 +313,46 @@ def _bars_html(r: dict) -> str:
     return "\n".join(parts)
 
 
+SUB_FAQ = [
+    (
+        "How much do ChatGPT Plus, Claude Pro and Google AI Pro cost in 2027?",
+        "On the vendors' US pricing pages checked December 31, 2026: ChatGPT Plus is $20 per month, Claude Pro is $20 "
+        "per month ($200 a year if billed yearly, about $16.67 a month) and Google AI Pro is $19.99 per month "
+        "($199.99 a year). All three are the same $20-a-month tier; the difference is usage limits and what is bundled, "
+        "not the price.",
+    ),
+    (
+        "Is yearly billing cheaper for AI subscriptions?",
+        "For some plans. Claude Pro is $200 billed yearly instead of $240 monthly (saves $40 a year), Google AI Pro is "
+        "$199.99 a year instead of $239.88 (saves $39.89) and Microsoft 365 Premium is $199.99 a year instead of $239.88 "
+        "(saves $39.89). ChatGPT Plus has no yearly option as of December 31, 2026, and Perplexity lists annual-billing "
+        "prices only (Pro $17 a month, $204 a year).",
+    ),
+    (
+        "How much does a stack of two or three AI subscriptions cost per year?",
+        "At list price: ChatGPT Plus + Claude Pro = $40 a month, $480 a year. Adding Google AI Pro brings it to $59.99 a "
+        "month, $719.88 a year. Adding Microsoft 365 Premium ($19.99) brings it to $79.98 a month, $959.76 a year. "
+        "This calculator lets you pick the exact plans and billing terms you use.",
+    ),
+    (
+        "Does this include API usage charges?",
+        "No. This calculator covers flat monthly or yearly consumer subscriptions. API usage is billed separately per token by "
+        "OpenAI, Anthropic, Google and xAI — use the AI API token and cost calculator to estimate that part of the bill.",
+    ),
+    (
+        "Are free AI plans enough instead of paying?",
+        "Many people can replace a paid plan with a free tier or a mix of free tools. ChatGPT, Claude and Gemini all have "
+        "free tiers with usage limits, and there are free coding assistants, transcription tools and automation platforms "
+        "with monthly limits. Check the free-limit guides linked on this page before stacking another paid plan.",
+    ),
+    (
+        "Are these prices the same outside the United States?",
+        "No. Prices are US list prices in US dollars before tax, checked December 28–31, 2026. Vendors charge in local "
+        "currency in many countries, local taxes may be added, and prices and plan names (for example Google AI Plus, Pro "
+        "and Ultra tiers) can differ by country. Verify on the vendor's own pricing page before subscribing.",
+    ),
+]
+
 # ---------------------------------------------------------------------------
 # Shared JSON-LD helpers
 # ---------------------------------------------------------------------------
@@ -373,6 +413,14 @@ def _hub_main(in_article_ad_html: str) -> str:
         'cost per 1,000 requests, using official list prices checked December 28, 2026.</span>'
         '<span class="calc-tile-more">Open the calculator <span aria-hidden="true">→</span></span>'
         '</a>'
+        '<a class="calc-tile" href="/calculators/ai-subscription-cost/">'
+        '<span class="calc-tile-icon" aria-hidden="true">$</span>'
+        '<span class="calc-tile-kicker">CALCULATOR 02 · SUBSCRIPTIONS</span>'
+        '<strong class="calc-tile-title">AI Subscription Cost Calculator (2027)</strong>'
+        '<span class="calc-tile-desc">Pick the AI plans you pay for — ChatGPT, Claude, Google AI, Perplexity, Microsoft 365 — '
+        'to see monthly and yearly cost, your biggest line item and whether yearly billing saves money.</span>'
+        '<span class="calc-tile-more">Open the calculator <span aria-hidden="true">→</span></span>'
+        '</a>'
         '</div>'
     )
     main = (
@@ -398,8 +446,14 @@ def _hub_main(in_article_ad_html: str) -> str:
         'provider\'s official pricing page on December 28, 2026. They change often, and taxes, caching discounts, batch '
         'rates and long-context surcharges are not included — verify the latest rate on the provider\'s page before you '
         'commit to a budget.</p>\n'
+        '    <p>The <a href="/calculators/ai-subscription-cost/">AI Subscription Cost Calculator</a> covers the other half '
+        'of AI spending: flat consumer plans such as ChatGPT Plus, Claude Pro, Google AI Pro, Perplexity Pro and '
+        'Microsoft 365 Premium. It totals monthly and yearly costs and checks whether yearly billing is cheaper for the '
+        'same plan (US list prices checked December 28–31, 2026).</p>\n'
         '    <h2>Related reading</h2>\n'
         '    <ul>\n'
+        '      <li><a href="/posts/chatgpt-plus-vs-claude-pro-vs-google-ai-pro-2027/">ChatGPT Plus vs Claude Pro vs Google AI Pro: Which $20 Plan Is Worth It in 2027</a></li>\n'
+        '      <li><a href="/posts/best-free-ai-coding-assistants-vs-code-2027/">6 Free AI Coding Assistants for VS Code and Cursor: Free Limits Side by Side</a></li>\n'
         '      <li><a href="/posts/ai-model-context-windows-explained-plain-english/">AI Model Context Windows Explained in Plain English: What Limits Mean for Your Files</a></li>\n'
         '      <li><a href="/posts/how-to-pick-an-ai-chatbot-for-customer-questions-on-a-small-site/">How to Pick an AI Chatbot for Customer Questions on a Small Site</a></li>\n'
         '      <li><a href="/posts/chatgpt-plus-vs-claude-pro-vs-google-ai-pro-2027/">ChatGPT Plus vs Claude Pro vs Google AI Pro: Which $20 Plan Is Worth It in 2027</a></li>\n'
@@ -632,6 +686,153 @@ def _ai_cost_main(site: dict, in_article_ad_html: str) -> str:
 # Assembly: called from build.py
 # ---------------------------------------------------------------------------
 
+# ---------------------------------------------------------------------------
+# Calculator: /calculators/ai-subscription-cost/
+# ---------------------------------------------------------------------------
+
+SUB_SERVICES = [
+    ("chatgpt", "ChatGPT (OpenAI)", [
+        ("go", "Go — $8/mo"), ("plus", "Plus — $20/mo"), ("pro100", "Pro — from $100/mo")]),
+    ("claude", "Claude (Anthropic)", [
+        ("pro_m", "Pro — $20/mo (monthly)"), ("pro_y", "Pro — $17/mo ($200 billed yearly)"),
+        ("max", "Max — $100/mo"), ("ultra", "Ultra — $200/mo")]),
+    ("google", "Google AI (Gemini)", [
+        ("plus", "AI Plus — $4.99/mo"), ("pro_m", "AI Pro — $19.99/mo (monthly)"),
+        ("pro_y", "AI Pro — $16.67/mo ($199.99 billed yearly)"), ("ultra5", "AI Ultra 5x — $99.99/mo"),
+        ("ultra20", "AI Ultra 20x — $199.99/mo")]),
+    ("perplexity", "Perplexity", [
+        ("pro", "Pro — $17/mo (billed yearly, $204/yr)"), ("max", "Max — $167/mo (billed yearly)")]),
+    ("m365", "Microsoft 365 Premium (with Copilot)", [
+        ("m", "Premium — $19.99/mo (monthly)"), ("y", "Premium — $16.67/mo ($199.99 billed yearly)")]),
+]
+
+
+def _sub_cost_main(site: dict, in_article_ad_html: str) -> str:
+    defaults = {"chatgpt": "plus", "claude": "pro_m"}
+    rows = ""
+    for sid, name, plans in SUB_SERVICES:
+        opts = '<option value="none">Not using / free tier</option>'
+        for key, label in plans:
+            sel = ' selected' if defaults.get(sid) == key else ''
+            opts += f'<option value="{key}"{sel}>{label}</option>'
+        rows += (
+            '      <div class="field">\n'
+            f'        <label class="calc-label" for="as-{sid}">{name}</label>\n'
+            f'        <div class="input-wrap"><select id="as-{sid}" name="{sid}">{opts}</select></div>\n'
+            '      </div>\n'
+        )
+
+    price_rows = (
+        '<tr><td>ChatGPT</td><td>Go $8 · Plus $20 · Pro from $100 / mo</td><td>No yearly option listed</td></tr>'
+        '<tr><td>Claude</td><td>Pro $20 · Max $100 · Ultra $200 / mo</td><td>Pro $200/yr (≈$16.67/mo)</td></tr>'
+        '<tr><td>Google AI</td><td>Plus $4.99 · Pro $19.99 · Ultra 5x $99.99 · Ultra 20x $199.99 / mo</td><td>AI Pro $199.99/yr</td></tr>'
+        '<tr><td>Perplexity</td><td>Pro $17 · Max $167 / mo (annual billing)</td><td>Pro $204/yr</td></tr>'
+        '<tr><td>Microsoft 365 Premium</td><td>$19.99 / mo</td><td>$199.99/yr</td></tr>'
+    )
+
+    return f'''<section class="page-head wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/calculators/">Calculators</a><span aria-hidden="true">›</span><span>AI Subscription Cost Calculator</span></nav>
+  <p class="eyebrow">FREE CALCULATOR · AI SPEND</p>
+  <h1>AI Subscription Cost Calculator (2027)</h1>
+  <p class="lede">Pick the AI plans you pay for to see your <strong>real monthly and yearly cost</strong>, your biggest line item, and whether <strong>yearly billing</strong> would save money on the same plan. Prices are US list prices checked December 28–31, 2026 — everything runs in your browser.</p>
+  <p class="count">Free · no sign-up · US list prices before tax · ChatGPT, Claude, Google AI, Perplexity, Microsoft 365 Premium</p>
+</section>
+
+<section class="section wrap calc-layout" aria-label="AI subscription cost calculator">
+  <div class="calc-card">
+    <h2>Your AI stack</h2>
+    <p class="calc-card-sub">Choose one option per vendor. Leave vendors on "Not using" to skip them.</p>
+    <form class="calc-form" id="as-form" novalidate>
+{rows}      <div class="field">
+        <label class="calc-label" for="as-custom">Other AI tools ($ per month) <span class="opt">optional</span></label>
+        <div class="input-wrap"><input id="as-custom" name="custom" type="text" inputmode="decimal" autocomplete="off" value="0"></div>
+        <p class="field-help">Add anything not listed — Midjourney, Grammarly, a coding assistant or an API top-up — as its monthly cost.</p>
+      </div>
+      <div class="calc-actions">
+        <button class="btn" type="submit">Calculate</button>
+        <button class="btn btn-line" type="button" id="as-reset">Reset</button>
+      </div>
+      <p class="calc-error" id="as-error" role="alert" hidden></p>
+    </form>
+  </div>
+
+  <div class="calc-card result-card" aria-live="polite" aria-atomic="false">
+    <p class="calc-kicker">Monthly cost of your AI stack</p>
+    <p class="calc-big" id="as-big">$40.00/mo</p>
+    <p class="calc-sub" id="as-sub">2 paid AI tools · $480.00 per year at list price</p>
+    <div class="calc-facts calc-facts-2">
+      <div><span>Yearly cost</span><strong id="as-annual">$480</strong><small id="as-annual-sub">Monthly equivalents × 12 (annual plans use their yearly price)</small></div>
+      <div><span>Paid subscriptions</span><strong id="as-count">2</strong><small id="as-count-sub">Paid subscriptions selected</small></div>
+      <div><span>Savings on yearly billing</span><strong id="as-switch">$40.00/yr</strong><small id="as-switch-sub">Switch Claude (Anthropic) to yearly billing</small></div>
+      <div><span>Biggest line item</span><strong id="as-most">ChatGPT (OpenAI)</strong><small id="as-most-sub">$20.00/mo · Plus — $20/mo</small></div>
+    </div>
+    <p class="calc-note" id="as-note">Biggest line item: ChatGPT (OpenAI) ($20.00/mo). Choosing yearly billing where available would save $40.00 a year. Prices are US list prices before tax, checked December 31, 2026.</p>
+    <div class="table-wrap calc-table-wrap">
+      <table class="calc-table">
+        <caption class="sr-only">Selected AI subscriptions and their monthly and yearly cost</caption>
+        <thead><tr><th scope="col">Service</th><th scope="col">Plan</th><th scope="col">Billing</th><th scope="col" class="num">Monthly</th><th scope="col" class="num">Yearly</th></tr></thead>
+        <tbody id="as-rows">
+          <tr><th scope="row">ChatGPT (OpenAI)</th><td>Plus — $20/mo</td><td>Monthly</td><td class="num">$20.00</td><td class="num">$240.00</td></tr>
+          <tr><th scope="row">Claude (Anthropic)</th><td>Pro — $20/mo (monthly)</td><td>Monthly</td><td class="num">$20.00</td><td class="num">$240.00</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="calc-disclaimer">※ Estimate for planning only. Prices are US list prices before tax, checked December 28–31, 2026; vendors change prices and plan names often, and regional pricing differs. This calculator does not include API usage, team seats, taxes or promotional credits.</p>
+    <noscript><p class="calc-disclaimer">JavaScript is off. The numbers above show the example selection (ChatGPT Plus + Claude Pro, both monthly). Turn on JavaScript to choose your own plans.</p></noscript>
+  </div>
+</section>
+
+{in_article_ad_html}
+
+<section class="section wrap">
+  <div class="calc-guide">
+    <h2>2027 consumer AI plan prices (US list, checked December 31, 2026)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Vendor</th><th>Monthly plans</th><th>Yearly option</th></tr></thead>
+        <tbody>{price_rows}</tbody>
+      </table>
+    </div>
+    <p>The “$20 tier” is crowded: ChatGPT Plus ($20), Claude Pro ($20) and Google AI Pro ($19.99) cost almost the same each month. What separates them is usage limits and bundled tools — Claude Pro includes Claude Code, Google AI Pro bundles Google One storage and Gemini models, and ChatGPT Plus is monthly only with no yearly discount. Paying for more than one of them is common, but it is also where costs stack up fastest.</p>
+
+    <h2>Monthly vs yearly billing: where the savings are</h2>
+    <ul>
+      <li><strong>Claude Pro</strong>: $20/mo = $240 a year, or $200 billed yearly (about $16.67/mo) — saves $40 a year.</li>
+      <li><strong>Google AI Pro</strong>: $19.99/mo = $239.88 a year, or $199.99 billed yearly — saves $39.89 a year.</li>
+      <li><strong>Microsoft 365 Premium</strong>: $19.99/mo = $239.88 a year, or $199.99 billed yearly — saves $39.89 a year.</li>
+      <li><strong>ChatGPT Plus / Go / Pro</strong>: no yearly option listed as of December 31, 2026.</li>
+      <li><strong>Perplexity</strong>: the pricing page shows annual-billing prices only — Pro $17/mo ($204/yr) and Max $167/mo.</li>
+    </ul>
+    <p>Yearly billing only saves money if you keep the plan for the full year. If you switch tools often or are testing whether a plan is worth it, the monthly plan costs less up front even when the monthly rate is higher.</p>
+
+    <h2>What this calculator leaves out</h2>
+    <ul>
+      <li><strong>API usage</strong> — pay-as-you-go token charges are separate. Estimate them with the <a href="/calculators/ai-api-cost/">AI API token and cost calculator</a>.</li>
+      <li><strong>Taxes and local currency</strong> — US list prices before tax. Local prices and plan names differ by country.</li>
+      <li><strong>Team and business seats</strong> — per-seat plans (Business, Team, Enterprise) are not included.</li>
+      <li><strong>Promotions and credits</strong> — limited-time credits, student offers and included API credits (for example on ChatGPT Pro and Claude Max) are not counted.</li>
+    </ul>
+
+    <h2>Frequently asked questions</h2>
+    {_faq_html(SUB_FAQ)}
+
+    <div class="sources">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://openai.com/chatgpt/pricing/" target="_blank" rel="noopener noreferrer">OpenAI — ChatGPT pricing</a></li>
+        <li><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Anthropic — Claude pricing</a></li>
+        <li><a href="https://gemini.google/subscriptions/" target="_blank" rel="noopener noreferrer">Google — Gemini subscriptions (Google AI plans)</a></li>
+        <li><a href="https://www.perplexity.ai/pro" target="_blank" rel="noopener noreferrer">Perplexity — Pro pricing</a></li>
+        <li><a href="https://www.microsoft.com/microsoft-365/buy/microsoft-365" target="_blank" rel="noopener noreferrer">Microsoft — Microsoft 365 plans</a></li>
+      </ul>
+    </div>
+    <p class="calc-count">Last updated 2027-01-01 · Prices checked December 28–31, 2026 · General information only; verify current prices on each vendor's pricing page before subscribing.</p>
+  </div>
+</section>
+
+<script src="/assets/calculators/ai-subscription-cost.js" defer></script>'''
+
+
 def calculator_pages(site: dict, base: str, head_block, page_shell, in_article_ad, esc):
     """Return (list[(relpath, html)], list[(loc, lastmod, changefreq, priority)])."""
     client = site["adsense_client"]
@@ -646,7 +847,7 @@ def calculator_pages(site: dict, base: str, head_block, page_shell, in_article_a
             "@type": "CollectionPage",
             "name": f'Free Calculators — {site["name"]}',
             "url": hub_url,
-            "description": "Free browser-based calculators from StackBrief, starting with an AI API token and cost comparison calculator.",
+            "description": "Free browser-based calculators from StackBrief: an AI API token and cost comparison calculator and an AI subscription cost calculator.",
             "inLanguage": "en-US",
             "isPartOf": {"@type": "WebSite", "name": site["name"], "url": base + "/"},
         },
@@ -655,14 +856,16 @@ def calculator_pages(site: dict, base: str, head_block, page_shell, in_article_a
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "AI API Token & Cost Comparison Calculator",
                  "url": f"{base}/calculators/ai-api-cost/"},
+                {"@type": "ListItem", "position": 2, "name": "AI Subscription Cost Calculator (2027)",
+                 "url": f"{base}/calculators/ai-subscription-cost/"},
             ],
         },
         _breadcrumb_ld(base, [("Home", "/"), ("Calculators", "/calculators/")]),
     ]
     hub_head = head_block(
         site,
-        title=f'Free Calculators — AI API Cost Comparison | {site["name"]}',
-        description="Free browser-based calculators from StackBrief: compare monthly AI API costs across OpenAI, Anthropic, Google and xAI models using official list prices.",
+        title=f'Free Calculators — AI API Cost & Subscription Cost | {site["name"]}',
+        description="Free browser-based calculators from StackBrief: compare monthly AI API costs across models, and total the monthly and yearly cost of ChatGPT, Claude, Google AI, Perplexity and Microsoft 365 subscriptions.",
         canonical=hub_url,
         og_type="website",
         og_image="/assets/images/og-default.jpg",
@@ -708,6 +911,42 @@ def calculator_pages(site: dict, base: str, head_block, page_shell, in_article_a
                       page_shell(site, head_html=ci_head, active="calculators", main_html=_ai_cost_main(site, ad_html))))
     sitemap.append((ci_url, CALC_LASTMOD, "weekly", "0.9"))
 
+    # ---- AI Subscription Cost Calculator /calculators/ai-subscription-cost/ ----
+    sub_url = f"{base}/calculators/ai-subscription-cost/"
+    sub_ld = [
+        {
+            "@type": "WebApplication",
+            "name": "AI Subscription Cost Calculator (2027)",
+            "url": sub_url,
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Any (web browser)",
+            "browserRequirements": "JavaScript",
+            "inLanguage": "en-US",
+            "isAccessibleForFree": True,
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+            "description": "Pick the AI plans you pay for — ChatGPT, Claude, Google AI, Perplexity, Microsoft 365 Premium — to see monthly and yearly cost, your biggest line item and whether yearly billing saves money. US list prices checked December 28–31, 2026.",
+            "publisher": {"@type": "Organization", "name": site["name"], "url": base + "/"},
+        },
+        _breadcrumb_ld(base, [
+            ("Home", "/"),
+            ("Calculators", "/calculators/"),
+            ("AI Subscription Cost Calculator", "/calculators/ai-subscription-cost/"),
+        ]),
+        _faq_jsonld(SUB_FAQ),
+    ]
+    sub_head = head_block(
+        site,
+        title=f'AI Subscription Cost Calculator (2027): ChatGPT, Claude, Google AI | {site["name"]}',
+        description="Free AI subscription cost calculator: pick ChatGPT Plus, Claude Pro, Google AI Pro, Perplexity Pro and Microsoft 365 Premium to see your monthly and yearly cost, biggest line item and yearly-billing savings. US list prices checked Dec 31, 2026.",
+        canonical=sub_url,
+        og_type="website",
+        og_image="/assets/images/og-default.jpg",
+        jsonld=sub_ld,
+    )
+    pages_out.append(("calculators/ai-subscription-cost/index.html",
+                      page_shell(site, head_html=sub_head, active="calculators", main_html=_sub_cost_main(site, ad_html))))
+    sitemap.append((sub_url, CALC_LASTMOD, "weekly", "0.9"))
+
     return pages_out, sitemap
 
 
@@ -717,13 +956,20 @@ def home_calc_section() -> str:
         '\n<section class="section wrap" aria-labelledby="calc-title">\n'
         '  <div class="section-head"><h2 id="calc-title">Free calculators</h2>'
         '<div class="section-links"><a class="section-more" href="/calculators/">All calculators <span aria-hidden="true">→</span></a></div></div>\n'
-        '  <div class="calc-grid calc-grid-single">'
+        '  <div class="calc-grid">'
         '<a class="calc-tile" href="/calculators/ai-api-cost/">'
         '<span class="calc-tile-icon" aria-hidden="true">AI</span>'
         '<span class="calc-tile-kicker">AI API COST · DEC 2026 RATES</span>'
         '<strong class="calc-tile-title">AI API Token &amp; Cost Comparison Calculator</strong>'
         '<span class="calc-tile-desc">Enter your monthly input and output tokens to compare 14 OpenAI, Anthropic, Google and xAI '
         'models — monthly cost for each, the cheapest pick for your workload and cost per 1,000 requests.</span>'
+        '<span class="calc-tile-more">Open the calculator <span aria-hidden="true">→</span></span>'
+        '</a>'
+        '<a class="calc-tile" href="/calculators/ai-subscription-cost/">'
+        '<span class="calc-tile-icon" aria-hidden="true">$</span>'
+        '<span class="calc-tile-kicker">AI SUBSCRIPTIONS · JAN 2027 PRICES</span>'
+        '<strong class="calc-tile-title">AI Subscription Cost Calculator</strong>'
+        '<span class="calc-tile-desc">Pick the AI plans you pay for to see monthly and yearly cost, your biggest line item and whether yearly billing saves money.</span>'
         '<span class="calc-tile-more">Open the calculator <span aria-hidden="true">→</span></span>'
         '</a>'
         '</div>\n'
