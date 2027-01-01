@@ -761,7 +761,7 @@ def _sub_cost_main(site: dict, in_article_ad_html: str) -> str:
     <p class="calc-big" id="as-big">$40.00/mo</p>
     <p class="calc-sub" id="as-sub">2 paid AI tools · $480.00 per year at list price</p>
     <div class="calc-facts calc-facts-2">
-      <div><span>Yearly cost</span><strong id="as-annual">$480</strong><small id="as-annual-sub">Monthly equivalents × 12 (annual plans use their yearly price)</small></div>
+      <div><span>Yearly cost</span><strong id="as-annual">$480.00</strong><small id="as-annual-sub">Monthly equivalents × 12 (annual plans use their yearly price)</small></div>
       <div><span>Paid subscriptions</span><strong id="as-count">2</strong><small id="as-count-sub">Paid subscriptions selected</small></div>
       <div><span>Savings on yearly billing</span><strong id="as-switch">$40.00/yr</strong><small id="as-switch-sub">Switch Claude (Anthropic) to yearly billing</small></div>
       <div><span>Biggest line item</span><strong id="as-most">ChatGPT (OpenAI)</strong><small id="as-most-sub">$20.00/mo · Plus — $20/mo</small></div>

@@ -202,7 +202,7 @@
         ? r.paidCount + ' paid AI ' + (r.paidCount === 1 ? 'tool' : 'tools') + ' · ' + usd2(r.totalAnnual) + ' per year at list price'
         : 'No paid plan selected yet — choose your plans above (free tiers are $0).';
 
-      outAnnual.textContent = usd0(r.totalAnnual);
+      outAnnual.textContent = usd2(r.totalAnnual);
       outAnnualSub.textContent = 'Monthly equivalents × 12 (annual plans use their yearly price)';
       outCount.textContent = String(r.paidCount);
       outCountSub.textContent = r.paidCount ? 'Paid subscriptions selected' : 'All free tiers';
